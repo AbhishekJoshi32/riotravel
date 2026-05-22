@@ -1,0 +1,148 @@
+{
+  "bir-billing-paragliding": {
+    "title": "Bir Billing Paragliding Trip from Delhi NCR",
+    "description": "Soar over Himalayan valleys at Bir Billing — India's paragliding capital — from Ghaziabad & Delhi NCR. World-class paragliding, Tibetan monasteries, mountain cafes. For thrill-seekers from Indirapuram, Noida, Delhi.",
+    "duration": "3 Nights / 4 Days",
+    "images": ["https://images.unsplash.com/photo-1503220317266-8c3444e87e78?w=1280"],
+    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 10500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 15000 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights homestay/hotel", "Daily breakfast", "All tolls & parking"],
+    "exclusions": ["Paragliding charges (₹2,500–3,500)", "Lunch & dinner", "GoPro video", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Bir", "description": "Drive from Ghaziabad to Bir (510 km). Evening Tibetan colony & cafes." },
+      { "day": 2, "title": "Paragliding at Billing", "description": "Drive to Billing takeoff (2,400m). Tandem paragliding 20-30 min over Kangra Valley. Chokling & Sherabling Monasteries." },
+      { "day": 3, "title": "Bir Exploration", "description": "Bir Tea Factory, Tibetan handicrafts, Gunehar waterfall. Optional 2nd flight." },
+      { "day": 4, "title": "Bir to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (510 km)." }
+    ]
+  },
+  "dharamshala-mcleodganj": {
+    "title": "Dharamshala & McLeodganj Trip from Ghaziabad & Delhi NCR",
+    "description": "Explore Dharamshala & McLeodganj — home of Dalai Lama — from Delhi NCR. Tibetan culture, Triund trek, Bhagsu waterfall, Kangra Valley. For travelers from Indirapuram, Ghaziabad, Noida.",
+    "duration": "3 Nights / 4 Days",
+    "images": ["https://images.unsplash.com/photo-1573408259889-e93bed8d0d27?w=1280"],
+    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 11000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 16000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 25000 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation", "Daily breakfast", "All tolls & parking", "Dharamshala & McLeodganj sightseeing"],
+    "exclusions": ["Lunch & dinner", "Triund trek guide", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Dharamshala", "description": "Drive from Ghaziabad to Dharamshala (480 km). Evening HPCA Stadium." },
+      { "day": 2, "title": "McLeodganj Exploration", "description": "Dalai Lama Temple, Namgyal Monastery, Bhagsu Waterfall, Bhagsu Nag Temple. McLeodganj market." },
+      { "day": 3, "title": "Triund / Kangra Valley", "description": "Option A: Triund trek (9 km, 360° views). Option B: Kangra Fort, Norbulingka Institute." },
+      { "day": 4, "title": "Dharamshala to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (480 km)." }
+    ]
+  },
+  "manali-adventure": {
+    "title": "Manali Adventure Trip from Ghaziabad & Delhi NCR",
+    "description": "Adventure-packed Manali from Delhi NCR. Solang Valley, Rohtang Pass, Old Manali, Hadimba Temple. For couples, families, groups from Indirapuram, Ghaziabad, Noida.",
+    "duration": "4 Nights / 5 Days",
+    "images": ["https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1280"],
+    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 13000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 16000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 19000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 30000 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "4 nights accommodation", "Daily breakfast", "All tolls & parking", "Solang Valley & Manali sightseeing"],
+    "exclusions": ["Rohtang Pass permit", "Adventure activity charges", "Lunch & dinner", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Manali", "description": "Drive from Ghaziabad to Manali (540 km) via Chandigarh." },
+      { "day": 2, "title": "Manali Sightseeing", "description": "Hadimba Temple, Vashisht Hot Springs, Old Manali, Manu Temple, Club House. Mall Road." },
+      { "day": 3, "title": "Solang Valley", "description": "Paragliding, zorbing, zip-line, horse riding. Snow-capped peak views." },
+      { "day": 4, "title": "Rohtang / Atal Tunnel", "description": "Day trip to Rohtang Pass or Atal Tunnel. Snow activities." },
+      { "day": 5, "title": "Manali to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (540 km)." }
+    ]
+  },
+  "shimla-family": {
+    "title": "Shimla Family Trip from Ghaziabad & Delhi NCR",
+    "description": "Classic Shimla holiday from Delhi NCR. Colonial architecture, Mall Road, Kufri, toy train. Timeless hill station for families from Indirapuram, Ghaziabad, Noida, Greater Noida.",
+    "duration": "3 Nights / 4 Days",
+    "images": ["https://images.unsplash.com/photo-1597074866923-dc0589150234?w=1280"],
+    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 10000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 13000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 16000 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation", "Daily breakfast", "All tolls & parking", "Shimla & Kufri sightseeing"],
+    "exclusions": ["Lunch & dinner", "Toy train tickets", "Horse riding at Kufri", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Shimla", "description": "Drive to Shimla (350 km). Evening Mall Road, Ridge." },
+      { "day": 2, "title": "Shimla Sightseeing", "description": "Jakhoo Temple, Christ Church, Viceregal Lodge, State Museum." },
+      { "day": 3, "title": "Kufri Excursion", "description": "Kufri horse riding, Himalayan Nature Park. Optional toy train." },
+      { "day": 4, "title": "Shimla to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (350 km)." }
+    ]
+  },
+  "kasol-kheerganga": {
+    "title": "Kasol & Kheerganga Trek from Delhi NCR",
+    "description": "Backpacker's paradise — Kasol & Kheerganga — from Ghaziabad & Delhi NCR. Hot springs at 3,050m, Parvati Valley, Israeli cafes. For youth from Indirapuram, Noida, Delhi.",
+    "duration": "3 Nights / 4 Days",
+    "images": ["https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"],
+    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 10500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 15500 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation (hotel + camp)", "Daily breakfast", "All tolls & parking"],
+    "exclusions": ["Kheerganga trek guide", "Lunch & dinner", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Kasol", "description": "Drive from Ghaziabad to Kasol (510 km) via Chandigarh. Riverside overnight." },
+      { "day": 2, "title": "Kheerganga Trek", "description": "Trek from Barshaini to Kheerganga (12 km). Hot springs at 3,050m. Camp under stars." },
+      { "day": 3, "title": "Kheerganga to Kasol", "description": "Trek back. Visit Manikaran Sahib. Explore Kasol cafes." },
+      { "day": 4, "title": "Kasol to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (510 km)." }
+    ]
+  },
+  "spiti-valley-expedition": {
+    "title": "Spiti Valley Road Trip from Delhi NCR",
+    "description": "Epic Spiti Valley circuit from Ghaziabad & Delhi NCR. Moonscapes, ancient monasteries, Key Gompa, Chandratal Lake, highest villages. Bucket-list adventure from Indirapuram, Noida, Delhi.",
+    "duration": "8 Nights / 9 Days",
+    "images": ["https://images.unsplash.com/photo-1573408259889-e93bed8d0d27?w=1280"],
+    "price": { "Innova Crysta (6-seater)": { "capacity": 6, "total": 45000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 68000 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "8 nights accommodation", "Daily breakfast & dinner", "All tolls, parking & permits", "Experienced mountain driver"],
+    "exclusions": ["Lunch & personal expenses", "Inner Line Permits (if applicable)", "Travel insurance"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Shimla", "description": "Drive to Shimla (350 km)." },
+      { "day": 2, "title": "Shimla to Sangla", "description": "Drive to Sangla Valley (220 km). Kamru Fort." },
+      { "day": 3, "title": "Chitkul & Kalpa", "description": "Chitkul (last village on Indo-Tibet border). Drive to Kalpa. Kinner Kailash views." },
+      { "day": 4, "title": "Kalpa to Tabo", "description": "Enter Spiti. Tabo Monastery (1,000 years old, Ajanta of Himalayas)." },
+      { "day": 5, "title": "Tabo to Kaza", "description": "Dhankar Monastery. Key Monastery. Kaza — Spiti's capital." },
+      { "day": 6, "title": "Hikkim, Komic, Langza", "description": "World's highest post office. Highest motorable village. Langza Buddha statue." },
+      { "day": 7, "title": "Chandratal Lake", "description": "Drive to Chandratal (Moon Lake, 4,300m). Turquoise glacial lake. Camp." },
+      { "day": 8, "title": "Chandratal to Manali", "description": "Cross Kunzum Pass (4,590m). Drive to Manali via Atal Tunnel." },
+      { "day": 9, "title": "Manali to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (540 km)." }
+    ]
+  },
+  "dalhousie-khajjiar": {
+    "title": "Dalhousie & Khajjiar Trip from Delhi NCR",
+    "description": "Mini Switzerland of India — Khajjiar — with charming Dalhousie from Ghaziabad & Delhi NCR. Pine forests, meadows, colonial churches. Peaceful retreat from Indirapuram, Noida, Delhi.",
+    "duration": "3 Nights / 4 Days",
+    "images": ["https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"],
+    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 11500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 16500 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation", "Daily breakfast", "All tolls & parking", "Dalhousie & Khajjiar sightseeing"],
+    "exclusions": ["Lunch & dinner", "Adventure charges", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Dalhousie", "description": "Drive from Ghaziabad to Dalhousie (560 km). Evening Gandhi Chowk." },
+      { "day": 2, "title": "Dalhousie Sightseeing", "description": "St. John's Church, Subhash Baoli, Panchpula, Dainkund Peak trek." },
+      { "day": 3, "title": "Khajjiar Excursion", "description": "Khajjiar meadow (Mini Switzerland). Horse riding, zorbing. Khajji Nag Temple." },
+      { "day": 4, "title": "Dalhousie to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (560 km)." }
+    ]
+  },
+  "shimla-manali-combo": {
+    "title": "Shimla & Manali Combo from Delhi NCR",
+    "description": "Classic Shimla-Manali combo from Ghaziabad & Delhi NCR. Two iconic hill stations in one trip. Best honeymoon & family package from Indirapuram, Noida, Delhi.",
+    "duration": "6 Nights / 7 Days",
+    "images": ["https://images.unsplash.com/photo-1597074866923-dc0589150234?w=1280"],
+    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 19000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 28000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 42000 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "6 nights accommodation", "Daily breakfast", "All tolls & parking", "Shimla, Kufri, Manali, Solang sightseeing"],
+    "exclusions": ["Lunch & dinner", "Rohtang permit", "Adventure charges", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Shimla", "description": "Drive to Shimla (350 km). Evening Mall Road." },
+      { "day": 2, "title": "Shimla & Kufri", "description": "Jakhoo, Christ Church, Ridge. Afternoon Kufri." },
+      { "day": 3, "title": "Shimla to Manali", "description": "Scenic drive to Manali (260 km) via Kullu Valley." },
+      { "day": 4, "title": "Manali Sightseeing", "description": "Hadimba Temple, Vashisht, Old Manali, Mall Road." },
+      { "day": 5, "title": "Solang Valley", "description": "Full day — paragliding, skiing (winter), zorbing." },
+      { "day": 6, "title": "Rohtang / Atal Tunnel", "description": "Day trip to Rohtang Pass or Atal Tunnel. Snow activities." },
+      { "day": 7, "title": "Manali to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (540 km)." }
+    ]
+  },
+  "kullu-manali-honeymoon": {
+    "title": "Kullu Manali Honeymoon Package from Delhi NCR",
+    "description": "Romantic Kullu-Manali honeymoon from Ghaziabad & Delhi NCR. Snow-capped peaks, riverside walks, candlelight dinners. Perfect for newlyweds from Indirapuram, Noida, Delhi.",
+    "duration": "5 Nights / 6 Days",
+    "images": ["https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1280"],
+    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 15000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 22000 } },
+    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "5 nights deluxe accommodation", "Daily breakfast & dinner", "All tolls & parking", "Honeymoon room decoration", "Kullu & Manali sightseeing"],
+    "exclusions": ["Adventure activities", "Lunch", "Rohtang permit", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Delhi NCR to Manali", "description": "Drive from Ghaziabad to Manali (540 km). Room decorated for arrival." },
+      { "day": 2, "title": "Manali Local", "description": "Hadimba Temple, Van Vihar, Old Manali cafes, riverside walk." },
+      { "day": 3, "title": "Solang Valley", "description": "Adventure & snow activities. Couple photos with mountain backdrop." },
+      { "day": 4, "title": "Kullu Day", "description": "Kullu Valley, Manikaran Sahib, Great Himalayan National Park viewpoint." },
+      { "day": 5, "title": "Rohtang / Atal Tunnel", "description": "Day trip to Rohtang or Atal Tunnel. Snow point." },
+      { "day": 6, "title": "Manali to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (540 km)." }
+    ]
+  }
+}

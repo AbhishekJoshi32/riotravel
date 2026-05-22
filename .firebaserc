@@ -1,0 +1,17 @@
+{
+  "projects": {
+    "default": "rio-travels-india"
+  },
+  "targets": {
+    "rio-travels-india": {
+      "hosting": {
+        "prod": [
+          "rio-travels-india"
+        ],
+        "dev": [
+          "rio-travels-india-dev1"
+        ]
+      }
+    }
+  }
+}
