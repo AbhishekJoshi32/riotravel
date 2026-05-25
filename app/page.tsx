@@ -64,39 +64,48 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-6 text-center">
-            About Rio Travels India — Your Trusted Travel Agency in Indirapuram,
-            Ghaziabad
+            Best Taxi Service &amp; Travel Agency in Indirapuram, Ghaziabad — Rio Travels India
           </h2>
           <div className="prose prose-gray max-w-none text-gray-600 leading-relaxed space-y-4 text-sm md:text-base">
             <p>
-              <strong>Rio Travels India</strong> is a leading travel agency based
-              in <strong>Indirapuram, Ghaziabad</strong>, serving thousands of
+              <strong>Rio Travels India</strong> is the top-rated{" "}
+              <strong>taxi service in Indirapuram</strong> and{" "}
+              <strong>car rental company in Ghaziabad</strong>, serving thousands of
               happy travelers across{" "}
-              <strong>Noida, Greater Noida, Delhi, and the entire Delhi NCR</strong>{" "}
-              region since 2015. Whether you need an{" "}
-              <strong>airport transfer to IGI Airport</strong>, a weekend getaway to{" "}
-              <strong>Rishikesh, Manali, or Jaipur</strong>, or a custom family
+              <strong>Vasundhara, Vaishali, Kaushambi, Noida, Greater Noida, Crossing Republik, Delhi NCR</strong>{" "}
+              and the entire National Capital Region since 2015. Whether you need a{" "}
+              <strong>cab service in Indirapuram</strong>, an{" "}
+              <strong>airport taxi to IGI Airport Delhi</strong>, a weekend getaway to{" "}
+              <strong>Rishikesh, Manali, Shimla, Nainital, or Jaipur</strong>, or a custom family
               holiday package — we make it easy, affordable, and memorable.
             </p>
             <p>
               Our office is conveniently located at{" "}
-              <strong>869-A, Nyay Khand 2, Indirapuram</strong>, easily accessible
-              from Indirapuram Metro Station, Vaishali, Kaushambi, Vasundhara, and
-              Crossing Republik. We specialize in{" "}
+              <strong>869-A, Nyay Khand 2, Indirapuram, Ghaziabad 201014</strong>, easily accessible
+              from areas like <strong>Rajendra Nagar Ghaziabad, Shastri Nagar Ghaziabad, Pratap Vihar, Mohan Nagar, Sahibabad, Raj Nagar Extension</strong>,{" "}
+              and Delhi areas including <strong>Mayur Vihar, Patparganj, Preet Vihar, Vivek Vihar, Karol Bagh, Lajpat Nagar, Malviya Nagar, Rohini, Aerocity, Mahipalpur</strong>.{" "}
+              We specialize in{" "}
               <strong>
-                outstation cab bookings, Delhi sightseeing tours, marriage doli
-                services, corporate travel
+                outstation cab bookings, Delhi airport cab booking, local taxi service, corporate cab service, wedding car rental, Innova Crysta rental, luxury SUV rental
               </strong>
-              , and fully customizable tour itineraries for families, couples, and
-              groups.
+              , marriage doli services, and fully customizable tour itineraries for families, couples, and groups.
             </p>
             <p>
               Rated <strong>4.9 stars on Google</strong> with over{" "}
-              <strong>250+ reviews</strong>, Rio Travels India is the most trusted
-              name for travel in <strong>Ghaziabad and Delhi NCR</strong>. Our
-              services extend to popular destinations like Haridwar, Nainital,
-              Mussoorie, Shimla, Agra, Mathura, Varanasi, and Goa. We offer
-              transparent pricing, no hidden costs, and 24/7 customer support.
+              <strong>344 reviews</strong>, Rio Travels India is the most trusted
+              <strong> taxi service in Ghaziabad</strong> and <strong>Delhi NCR</strong>. Our
+              services extend to popular destinations like{" "}
+              <strong>Haridwar, Rishikesh, Dehradun, Char Dham Yatra, Mussoorie, Nainital, Haldwani, Shimla, Kullu Manali, Agra, Mathura, Vrindavan, Jaipur, Lucknow, Ayodhya, Prayagraj, Varanasi, Chandigarh, Punjab</strong>, and more.{" "}
+              We offer <strong>Innova Hycross luxury rental</strong>, <strong>tempo traveller rental</strong>,{" "}
+              sedan and SUV car rental with transparent pricing, no hidden costs, and{" "}
+              <strong>24x7 taxi service in Ghaziabad</strong>.
+            </p>
+            <p>
+              Looking for a <strong>reliable taxi service near me</strong>? Whether it&apos;s{" "}
+              <strong>Delhi to Haridwar taxi, Delhi to Agra cab, Delhi to Jaipur cab, Noida to airport taxi</strong>,{" "}
+              or a <strong>Char Dham Yatra package from Ghaziabad</strong> — Rio Travels India is your trusted travel partner.{" "}
+              We also offer <strong>chauffeur driven car rental, hourly cab rental, full day taxi booking, round trip taxi Delhi NCR</strong>,{" "}
+              and <strong>verified taxi drivers</strong> for a safe and comfortable journey.
             </p>
             <p className="text-center">
               <Link
@@ -112,7 +121,8 @@ export default function Home() {
               >
                 contact us today
               </Link>{" "}
-              to plan your next trip from Indirapuram, Ghaziabad.
+              to plan your next trip. Book online or call us for{" "}
+              <strong>instant cab booking in Indirapuram, Ghaziabad &amp; Delhi NCR</strong>.
             </p>
           </div>
         </div>

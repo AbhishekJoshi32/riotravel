@@ -46,7 +46,7 @@ export function LocalBusinessJsonLd() {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "4.9",
-      reviewCount: "250",
+      reviewCount: "344",
       bestRating: "5",
     },
     openingHoursSpecification: {
