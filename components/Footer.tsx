@@ -138,6 +138,13 @@ export function Footer() {
               +91 99109 94216
             </a>
             <a
+              href="tel:+919999050903"
+              className="flex items-start gap-3 hover:text-amber-400 transition-colors"
+            >
+              <Phone size={16} className="mt-0.5 shrink-0" />
+              +91 99990 50903
+            </a>
+            <a
               href="https://wa.me/919910994216"
               target="_blank"
               rel="noopener noreferrer"
