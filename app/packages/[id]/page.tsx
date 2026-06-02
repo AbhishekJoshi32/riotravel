@@ -397,14 +397,14 @@ export default async function PackageDetailPage({
                     Or reach us directly
                   </p>
                   <a
-                    href="tel:+919811244451"
+                    href="tel:+919910994216"
                     className="flex items-center justify-center gap-2 w-full py-3 border border-blue-200 text-blue-600 font-semibold rounded-xl hover:bg-blue-50 transition-colors text-sm"
                   >
                     <Phone className="h-4 w-4" />
-                    +91 98112 44451
+                    +91 99109 94216
                   </a>
                   <a
-                    href="https://wa.me/919811244451"
+                    href="https://wa.me/919910994216"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center gap-2 w-full py-3 border border-green-200 text-green-600 font-semibold rounded-xl hover:bg-green-50 transition-colors text-sm"

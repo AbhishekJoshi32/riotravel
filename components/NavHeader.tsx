@@ -36,11 +36,11 @@ export function NavHeader() {
             </span>
           </div>
           <a
-            href="tel:+919811244451"
+            href="tel:+919910994216"
             className="flex items-center gap-1.5 hover:text-amber-300 transition-colors font-medium"
           >
             <Phone className="h-3.5 w-3.5" />
-            +91 98112 44451
+            +91 99109 94216
           </a>
         </div>
       </div>
@@ -88,7 +88,7 @@ export function NavHeader() {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="tel:+919811244451"
+              href="tel:+919910994216"
               className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors text-sm shadow-sm"
             >
               <Phone className="h-4 w-4" />
@@ -147,11 +147,11 @@ export function NavHeader() {
                 Indirapuram, Ghaziabad
               </div>
               <a
-                href="tel:+919811244451"
+                href="tel:+919910994216"
                 className="flex items-center justify-center gap-2 w-full px-5 py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors"
               >
                 <Phone className="h-4 w-4" />
-                +91 98112 44451
+                +91 99109 94216
               </a>
             </div>
           </div>

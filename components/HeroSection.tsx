@@ -72,7 +72,7 @@ export function HeroSection() {
               <ArrowRight className="h-5 w-5" />
             </Link>
             <a
-              href="tel:+919811244451"
+              href="tel:+919910994216"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/15 backdrop-blur-sm hover:bg-white/25 text-white font-bold rounded-xl transition-colors text-lg border border-white/30"
             >
               <Phone className="h-5 w-5" />
@@ -96,7 +96,7 @@ export function HeroSection() {
                   />
                 ))}
               </div>
-              <span>4.9 on Google</span>
+              <span>4.9 on Tripadvisor</span>
             </div>
             <span className="hidden sm:inline">|</span>
             <span>250+ Happy Travelers</span>

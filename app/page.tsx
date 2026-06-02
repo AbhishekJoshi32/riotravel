@@ -91,7 +91,7 @@ export default function Home() {
               groups.
             </p>
             <p>
-              Rated <strong>4.9 stars on Google</strong> with over{" "}
+              Rated <strong>4.9 stars on Tripadvisor</strong> with over{" "}
               <strong>250+ reviews</strong>, Rio Travels India is the most trusted
               name for travel in <strong>Ghaziabad and Delhi NCR</strong>. Our
               services extend to popular destinations like Haridwar, Nainital,
@@ -123,7 +123,7 @@ export default function Home() {
       {/* Floating contact buttons */}
       <div className="fixed right-4 bottom-4 flex flex-col gap-3 z-50">
         <a
-          href="https://wa.me/919811244451"
+          href="https://wa.me/919910994216"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat on WhatsApp"
@@ -132,7 +132,7 @@ export default function Home() {
           <MessageCircle size={22} strokeWidth={1.5} />
         </a>
         <a
-          href="tel:+919811244451"
+          href="tel:+919910994216"
           aria-label="Call us"
           className="w-14 h-14 rounded-full bg-blue-600 flex items-center justify-center shadow-lg text-white hover:scale-110 transition-transform"
         >

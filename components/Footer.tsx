@@ -76,7 +76,7 @@ export function Footer() {
               <Instagram size={16} />
             </a>
             <a
-              href="https://wa.me/919811244451"
+              href="https://wa.me/919910994216"
               target="_blank"
               rel="noopener noreferrer"
               className="w-9 h-9 rounded-full bg-gray-800 flex items-center justify-center hover:bg-green-600 transition-colors"
@@ -131,14 +131,14 @@ export function Footer() {
           <h3 className="text-white font-bold text-base mb-4">Contact Us</h3>
           <address className="not-italic space-y-3 text-sm">
             <a
-              href="tel:+919811244451"
+              href="tel:+919910994216"
               className="flex items-start gap-3 hover:text-amber-400 transition-colors"
             >
               <Phone size={16} className="mt-0.5 shrink-0" />
-              +91 98112 44451
+              +91 99109 94216
             </a>
             <a
-              href="https://wa.me/919811244451"
+              href="https://wa.me/919910994216"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-start gap-3 hover:text-green-400 transition-colors"

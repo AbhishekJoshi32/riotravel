@@ -15,15 +15,15 @@ const contactCards = [
   {
     icon: Phone,
     title: "Call Us",
-    value: "+91 98112 44451",
-    href: "tel:+919811244451",
+    value: "+91 99109 94216",
+    href: "tel:+919910994216",
     color: "bg-blue-50 text-blue-600",
   },
   {
     icon: MessageCircle,
     title: "WhatsApp",
-    value: "+91 98112 44451",
-    href: "https://wa.me/919811244451",
+    value: "+91 99109 94216",
+    href: "https://wa.me/919910994216",
     color: "bg-green-50 text-green-600",
   },
   {

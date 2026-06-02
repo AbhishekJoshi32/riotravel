@@ -16,13 +16,13 @@ const ratings = [
     accent: "text-blue-600",
   },
   {
-    platform: "JustDial",
-    rating: 4.8,
+    platform: "Tripadvisor",
+    rating: 4.9,
     reviews: 180,
-    logo: "/logos/justdial.svg",
-    link: "https://www.justdial.com/Ghaziabad/Rio-Travels-India-Indirapuram/011PXX11-XX11-181127201545-P9U4_BZDET/writereview",
+    logo: "https://static.tacdn.com/img2/brand_refresh/Tripadvisor_lockup_horizontal_secondary_registered.svg",
+    link: "https://www.tripadvisor.in/UserReviewEdit-g1062901-d12524915-Rio_Travels_India-Ghaziabad_Ghaziabad_District_Uttar_Pradesh.html",
     bg: "bg-white",
-    accent: "text-red-600",
+    accent: "text-[#00AF87]",
   },
   {
     platform: "Facebook",
@@ -35,7 +35,13 @@ const ratings = [
   },
 ];
 
-function AnimatedCounter({ end, suffix = "" }: { end: number; suffix?: string }) {
+function AnimatedCounter({
+  end,
+  suffix = "",
+}: {
+  end: number;
+  suffix?: string;
+}) {
   const ref = useRef<HTMLSpanElement>(null);
   const isInView = useInView(ref, { once: true });
   const [count, setCount] = useState(0);

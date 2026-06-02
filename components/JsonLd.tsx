@@ -33,7 +33,7 @@ export function LocalBusinessJsonLd() {
     description:
       "Best travel agency in Indirapuram, Ghaziabad offering curated tour packages, airport transfers, outstation trips, Delhi sightseeing & marriage doli services across Delhi NCR, Noida & Uttar Pradesh.",
     url: SITE_URL,
-    telephone: "+919811244451",
+    telephone: "+919910994216",
     email: "info@riotravelsindia.com",
     image: `${SITE_URL}/logo.png`,
     logo: `${SITE_URL}/logo.png`,
@@ -128,7 +128,7 @@ export function OrganizationJsonLd() {
     image: `${SITE_URL}/logo.png`,
     description:
       "Top-rated travel agency in Indirapuram, Ghaziabad. Tour packages, airport transfers, outstation trips & Delhi sightseeing across Noida, Greater Noida & Delhi NCR.",
-    telephone: "+919811244451",
+    telephone: "+919910994216",
     email: "info@riotravelsindia.com",
     address: sharedAddress,
     geo: sharedGeo,
@@ -136,7 +136,7 @@ export function OrganizationJsonLd() {
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: "+919811244451",
+        telephone: "+919910994216",
         contactType: "customer service",
         areaServed: "IN",
         availableLanguage: ["English", "Hindi"],

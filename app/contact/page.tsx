@@ -4,9 +4,9 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 
 export const metadata = {
-  title: "Contact Us — Rio Travels India, Indirapuram, Ghaziabad | Call +91 98112 44451",
+  title: "Contact Us — Rio Travels India, Indirapuram, Ghaziabad | Call +91 99109 94216",
   description:
-    "Get in touch with Rio Travels India at Indirapuram, Ghaziabad for travel inquiries, bookings & tour packages. Call +91 98112 44451, WhatsApp or visit our office at Nyay Khand 2. Serving Noida, Greater Noida & Delhi NCR.",
+    "Get in touch with Rio Travels India at Indirapuram, Ghaziabad for travel inquiries, bookings & tour packages. Call +91 99109 94216, WhatsApp or visit our office at Nyay Khand 2. Serving Noida, Greater Noida & Delhi NCR.",
   keywords: [
     "contact Rio Travels India",
     "travel agency phone Indirapuram",
@@ -29,7 +29,7 @@ export const metadata = {
     card: "summary_large_image" as const,
     title: "Contact Rio Travels India — Indirapuram, Ghaziabad",
     description:
-      "Call +91 98112 44451 or WhatsApp for travel bookings from Indirapuram, Ghaziabad & Delhi NCR.",
+      "Call +91 99109 94216 or WhatsApp for travel bookings from Indirapuram, Ghaziabad & Delhi NCR.",
   },
 };
 

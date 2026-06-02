@@ -130,14 +130,14 @@ export default function BookNowModal({ packageTitle }: BookNowModalProps) {
                   </p>
                   <div className="flex flex-col gap-2">
                     <a
-                      href="tel:+919811244451"
+                      href="tel:+919910994216"
                       className="flex items-center justify-center gap-2 text-blue-600 font-semibold text-sm hover:underline"
                     >
                       <Phone className="h-4 w-4" />
-                      +91 98112 44451
+                      +91 99109 94216
                     </a>
                     <a
-                      href="https://wa.me/919811244451"
+                      href="https://wa.me/919910994216"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center justify-center gap-2 text-green-600 font-semibold text-sm hover:underline"

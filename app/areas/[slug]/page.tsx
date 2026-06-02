@@ -19,7 +19,7 @@ export async function generateMetadata({
   if (!loc) return {};
 
   const title = `Best Travel Agency & Cab Service in ${loc.name}, ${loc.city} | Rio Travels India`;
-  const description = `Rio Travels India — your trusted travel agency in ${loc.name}, ${loc.city}. Book tour packages, airport transfers, outstation cabs & marriage doli service. Serving ${loc.name} with 24/7 reliable service. Call +91 98112 44451.`;
+  const description = `Rio Travels India — your trusted travel agency in ${loc.name}, ${loc.city}. Book tour packages, airport transfers, outstation cabs & marriage doli service. Serving ${loc.name} with 24/7 reliable service. Call +91 99109 94216.`;
 
   return {
     title,
@@ -123,10 +123,10 @@ export default async function AreaPage({
               View Packages <ArrowRight className="w-4 h-4" />
             </Link>
             <a
-              href="tel:+919811244451"
+              href="tel:+919910994216"
               className="inline-flex items-center gap-2 bg-green-500 text-white font-bold px-8 py-3 rounded-xl hover:bg-green-600 transition"
             >
-              <Phone className="w-4 h-4" /> Call Now — 98112 44451
+              <Phone className="w-4 h-4" /> Call Now — 99109 94216
             </a>
           </div>
         </div>
@@ -206,9 +206,9 @@ export default async function AreaPage({
           </div>
           <div>
             <div className="text-3xl font-extrabold flex items-center justify-center gap-1">
-              4.8 <Star className="w-5 h-5 fill-yellow-300 text-yellow-300" />
+              4.9 <Star className="w-5 h-5 fill-yellow-300 text-yellow-300" />
             </div>
-            <div className="text-blue-200 text-sm mt-1">Google Rating</div>
+            <div className="text-blue-200 text-sm mt-1">Tripadvisor Rating</div>
           </div>
           <div>
             <div className="text-3xl font-extrabold">50+</div>

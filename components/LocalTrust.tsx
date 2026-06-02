@@ -6,7 +6,7 @@ import { MapPin, Shield, Clock, Users } from "lucide-react";
 const stats = [
   { icon: Users, label: "Happy Travelers", value: "250+" },
   { icon: Clock, label: "Years of Service", value: "9+" },
-  { icon: Shield, label: "Google Rating", value: "4.9" },
+  { icon: Shield, label: "Tripadvisor Rating", value: "4.9" },
   { icon: MapPin, label: "Areas Covered", value: "6+" },
 ];
 

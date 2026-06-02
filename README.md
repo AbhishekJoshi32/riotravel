@@ -261,7 +261,7 @@ Phone, address, email appear in:
 - `components/JsonLd.tsx` (LocalBusiness schema)
 - `app/areas/[slug]/page.tsx` (area pages)
 
-Search for `98112 44451` or `869-A` to find all instances.
+Search for `99109 94216` or `869-A` to find all instances.
 
 ### Edit Navigation
 

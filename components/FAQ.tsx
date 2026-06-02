@@ -16,7 +16,7 @@ const faqs = [
   {
     question: "How do I book a tour package or cab from Ghaziabad?",
     answer:
-      "You can book online through our website, call us at +91 98112 44451, or WhatsApp us anytime. We respond within 30 minutes during business hours. Visit our packages page to browse options.",
+      "You can book online through our website, call us at +91 99109 94216, or WhatsApp us anytime. We respond within 30 minutes during business hours. Visit our packages page to browse options.",
   },
   {
     question: "Do you offer airport transfer services from Indirapuram?",
