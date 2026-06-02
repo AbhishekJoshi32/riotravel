@@ -1,7 +1,7 @@
 import { getPackages, getPackageById } from "@/lib/packages";
 import { BreadcrumbJsonLd, TourProductJsonLd } from "@/components/JsonLd";
 import BookNowModal from "@/components/BookNowModal";
-import Image from "next/image";
+import { SafeImage } from "@/components/SafeImage";
 import Link from "next/link";
 import {
   ChevronRight,
@@ -172,7 +172,7 @@ export default async function PackageDetailPage({
                       i === 0 ? "md:col-span-2 h-64 md:h-80" : "h-48"
                     }`}
                   >
-                    <Image
+                    <SafeImage
                       src={img}
                       alt={`${pkg.title} tour package from Indirapuram, Ghaziabad — photo ${i + 1} | Rio Travels India`}
                       fill
@@ -438,7 +438,7 @@ export default async function PackageDetailPage({
                   >
                     {r.images?.[0] && (
                       <div className="relative h-40 overflow-hidden">
-                        <Image
+                        <SafeImage
                           src={r.images[0]}
                           alt={`${r.title} — tour package from Indirapuram, Ghaziabad | Rio Travels India`}
                           fill

@@ -2,8 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
 import { Package } from "@/lib/packages";
-import { Clock, ArrowRight, CheckCircle } from "lucide-react";
+import { Clock, ArrowRight, CheckCircle, MapPin } from "lucide-react";
+
+const FALLBACK_IMAGE = "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80";
 
 function getMinPrice(pkg: Package): number {
   const priceObj = pkg.price as
@@ -18,6 +21,35 @@ function getMinPrice(pkg: Package): number {
   return totals.length ? Math.min(...totals) : 0;
 }
 
+function PackageImage({ src, alt }: { src: string; alt: string }) {
+  const [imgSrc, setImgSrc] = useState(src);
+  const [hasError, setHasError] = useState(false);
+
+  return (
+    <>
+      {hasError ? (
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-100 to-blue-50 flex items-center justify-center">
+          <MapPin className="h-12 w-12 text-blue-300" />
+        </div>
+      ) : (
+        <Image
+          src={imgSrc}
+          alt={alt}
+          fill
+          className="object-cover group-hover:scale-105 transition-transform duration-500"
+          onError={() => {
+            if (imgSrc !== FALLBACK_IMAGE) {
+              setImgSrc(FALLBACK_IMAGE);
+            } else {
+              setHasError(true);
+            }
+          }}
+        />
+      )}
+    </>
+  );
+}
+
 export function Packages({ packages }: { packages: Package[] }) {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4 max-w-7xl mx-auto">
@@ -29,15 +61,11 @@ export function Packages({ packages }: { packages: Package[] }) {
             className="group bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl transition-all duration-300"
           >
             {/* Image */}
-            <div className="relative h-52 overflow-hidden">
-              {pkg.images?.[0] && (
-                <Image
-                  src={pkg.images[0]}
-                  alt={`${pkg.title} — tour package from Rio Travels India, Indirapuram`}
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              )}
+            <div className="relative h-52 overflow-hidden bg-gray-100">
+              <PackageImage
+                src={pkg.images?.[0] || FALLBACK_IMAGE}
+                alt={`${pkg.title} — tour package from Rio Travels India, Indirapuram`}
+              />
               {pkg.duration && (
                 <div className="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 bg-white/90 backdrop-blur-sm rounded-full text-xs font-semibold text-gray-700">
                   <Clock className="h-3.5 w-3.5" />

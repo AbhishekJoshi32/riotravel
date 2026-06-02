@@ -9,7 +9,7 @@ const ratings = [
   {
     platform: "Google",
     rating: 4.9,
-    reviews: 250,
+    reviews: 344,
     logo: "/logos/google.svg",
     link: "https://g.page/r/CT7f0rJ7gmwWEAI/review",
     bg: "bg-white",

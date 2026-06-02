@@ -1,6 +1,7 @@
 import { ref, get } from "firebase/database";
 import { db } from "./firebase";
 import { localPackages } from "./local-packages";
+import { localReviews } from "./local-reviews";
 
 export interface Package {
   id: string;
@@ -77,31 +78,32 @@ export async function getPackageById(id: string): Promise<Package | null> {
 }
 
 export async function getTestimonials(): Promise<
-  { name: string; quote: string }[]
+  { name: string; quote: string; destination?: string; timeAgo?: string }[]
 > {
   try {
     const testimonialsRef = ref(db, "testinomial");
     const snapshot = await get(testimonialsRef);
+    let firebaseReviews: { name: string; quote: string }[] = [];
     if (snapshot.exists()) {
       const data = snapshot.val();
-      // Handle different data structures
       if (Array.isArray(data)) {
-        return data.filter((item) => item && item.name && item.quote);
+        firebaseReviews = data.filter((item) => item && item.name && item.quote);
       } else if (typeof data === "object" && data !== null) {
-        // If it's an object with keys, extract the values
-        const testimonials = Object.values(data).filter(
+        firebaseReviews = Object.values(data).filter(
           (item) =>
             item &&
             typeof item === "object" &&
             "name" in item &&
             "quote" in item,
-        );
-        return testimonials as { name: string; quote: string }[];
+        ) as { name: string; quote: string }[];
       }
     }
-    return [];
+    // Merge: Firebase first, then local (deduplicate by name)
+    const seen = new Set(firebaseReviews.map((r) => r.name));
+    const localOnly = localReviews.filter((r) => !seen.has(r.name));
+    return [...firebaseReviews, ...localOnly];
   } catch (error) {
-    console.error("Error fetching testimonials:", error);
-    return [];
+    console.error("Error fetching testimonials, using local:", error);
+    return localReviews;
   }
 }
