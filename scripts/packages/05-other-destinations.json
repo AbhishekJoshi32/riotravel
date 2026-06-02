@@ -3,179 +3,645 @@
     "title": "Goa Beach Holiday from Ghaziabad & Delhi NCR",
     "description": "Sun, sand & sea in Goa from Delhi NCR. Beaches, nightlife, water sports, Portuguese heritage. Perfect vacation from Indirapuram, Ghaziabad, Noida.",
     "duration": "4 Nights / 5 Days",
-    "images": ["https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1280"],
-    "price": { "Flight + Sedan": { "capacity": 4, "total": 18000 }, "Flight + Innova": { "capacity": 6, "total": 24000 } },
-    "inclusions": ["Airport transfers in Goa", "4 nights beachside hotel", "Daily breakfast", "North & South Goa sightseeing", "All local transport"],
-    "exclusions": ["Delhi-Goa flights (book separately)", "Water sports", "Lunch & dinner", "Personal expenses"],
+    "images": [
+      "/packages/goa-beach-holiday.jpg"
+    ],
+    "price": {
+      "Flight + Sedan": {
+        "capacity": 4,
+        "total": 18000
+      },
+      "Flight + Innova": {
+        "capacity": 6,
+        "total": 24000
+      }
+    },
+    "inclusions": [
+      "Airport transfers in Goa",
+      "4 nights beachside hotel",
+      "Daily breakfast",
+      "North & South Goa sightseeing",
+      "All local transport"
+    ],
+    "exclusions": [
+      "Delhi-Goa flights (book separately)",
+      "Water sports",
+      "Lunch & dinner",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Arrive Goa", "description": "Arrive Goa airport. Transfer to hotel. Evening Calangute/Baga beach sunset." },
-      { "day": 2, "title": "North Goa", "description": "Aguada Fort, Chapora Fort, Vagator Beach, Anjuna Flea Market, Baga nightlife." },
-      { "day": 3, "title": "South Goa", "description": "Basilica of Bom Jesus, Se Cathedral, Palolem Beach, Colva Beach, Dudhsagar Falls viewpoint." },
-      { "day": 4, "title": "Water Sports & Leisure", "description": "Parasailing, jet ski, banana ride at Calangute. Afternoon cruise on Mandovi River." },
-      { "day": 5, "title": "Depart Goa", "description": "Morning leisure. Transfer to airport. Fly back to Delhi." }
+      {
+        "day": 1,
+        "title": "Arrive Goa",
+        "description": "Arrive Goa airport. Transfer to hotel. Evening Calangute/Baga beach sunset."
+      },
+      {
+        "day": 2,
+        "title": "North Goa",
+        "description": "Aguada Fort, Chapora Fort, Vagator Beach, Anjuna Flea Market, Baga nightlife."
+      },
+      {
+        "day": 3,
+        "title": "South Goa",
+        "description": "Basilica of Bom Jesus, Se Cathedral, Palolem Beach, Colva Beach, Dudhsagar Falls viewpoint."
+      },
+      {
+        "day": 4,
+        "title": "Water Sports & Leisure",
+        "description": "Parasailing, jet ski, banana ride at Calangute. Afternoon cruise on Mandovi River."
+      },
+      {
+        "day": 5,
+        "title": "Depart Goa",
+        "description": "Morning leisure. Transfer to airport. Fly back to Delhi."
+      }
     ]
   },
   "kerala-backwaters": {
     "title": "Kerala Backwaters & Hill Station from Delhi NCR",
     "description": "God's Own Country — Kerala — from Ghaziabad & Delhi NCR. Alleppey houseboat, Munnar tea gardens, Cochin heritage. Dream vacation from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
-    "images": ["https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1280"],
-    "price": { "Flight + Sedan": { "capacity": 4, "total": 25000 }, "Flight + Innova": { "capacity": 6, "total": 32000 } },
-    "inclusions": ["Airport transfers in Kerala", "5 nights accommodation (1 night houseboat)", "Daily breakfast", "Houseboat with all meals", "Munnar, Alleppey, Cochin sightseeing"],
-    "exclusions": ["Delhi-Cochin flights", "Lunch & dinner (except houseboat)", "Personal expenses"],
+    "images": [
+      "/packages/kerala-backwaters.jpg"
+    ],
+    "price": {
+      "Flight + Sedan": {
+        "capacity": 4,
+        "total": 25000
+      },
+      "Flight + Innova": {
+        "capacity": 6,
+        "total": 32000
+      }
+    },
+    "inclusions": [
+      "Airport transfers in Kerala",
+      "5 nights accommodation (1 night houseboat)",
+      "Daily breakfast",
+      "Houseboat with all meals",
+      "Munnar, Alleppey, Cochin sightseeing"
+    ],
+    "exclusions": [
+      "Delhi-Cochin flights",
+      "Lunch & dinner (except houseboat)",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Arrive Cochin", "description": "Arrive Cochin. Fort Kochi walk, Chinese Fishing Nets, St. Francis Church. Kathakali show." },
-      { "day": 2, "title": "Cochin to Munnar", "description": "Drive to Munnar (130 km). Tea gardens, Eravikulam National Park, Mattupetty Dam." },
-      { "day": 3, "title": "Munnar Exploration", "description": "Top Station, Kundala Lake, Tea Museum, Echo Point, Flower Garden." },
-      { "day": 4, "title": "Munnar to Alleppey", "description": "Drive to Alleppey (170 km). Board houseboat. Backwater cruise with Kerala meals." },
-      { "day": 5, "title": "Alleppey to Cochin", "description": "Morning backwater views. Drive to Cochin. Lulu Mall, Marine Drive." },
-      { "day": 6, "title": "Depart Cochin", "description": "Transfer to airport. Fly back to Delhi." }
+      {
+        "day": 1,
+        "title": "Arrive Cochin",
+        "description": "Arrive Cochin. Fort Kochi walk, Chinese Fishing Nets, St. Francis Church. Kathakali show."
+      },
+      {
+        "day": 2,
+        "title": "Cochin to Munnar",
+        "description": "Drive to Munnar (130 km). Tea gardens, Eravikulam National Park, Mattupetty Dam."
+      },
+      {
+        "day": 3,
+        "title": "Munnar Exploration",
+        "description": "Top Station, Kundala Lake, Tea Museum, Echo Point, Flower Garden."
+      },
+      {
+        "day": 4,
+        "title": "Munnar to Alleppey",
+        "description": "Drive to Alleppey (170 km). Board houseboat. Backwater cruise with Kerala meals."
+      },
+      {
+        "day": 5,
+        "title": "Alleppey to Cochin",
+        "description": "Morning backwater views. Drive to Cochin. Lulu Mall, Marine Drive."
+      },
+      {
+        "day": 6,
+        "title": "Depart Cochin",
+        "description": "Transfer to airport. Fly back to Delhi."
+      }
     ]
   },
   "kashmir-paradise": {
     "title": "Kashmir Paradise Tour from Delhi NCR",
     "description": "Paradise on Earth — Kashmir — from Ghaziabad & Delhi NCR. Dal Lake shikara, Gulmarg gondola, Pahalgam valleys. Dream trip from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
-    "images": ["https://images.unsplash.com/photo-1566837945700-30057527ade0?w=1280"],
-    "price": { "Flight + Innova": { "capacity": 6, "total": 32000 }, "Flight + Tempo": { "capacity": 12, "total": 48000 } },
-    "inclusions": ["Airport transfers in Kashmir", "5 nights (hotel + 1 night houseboat)", "Daily breakfast & dinner", "Srinagar, Gulmarg, Pahalgam sightseeing", "Shikara ride on Dal Lake"],
-    "exclusions": ["Delhi-Srinagar flights", "Gondola tickets", "Pony rides", "Personal expenses"],
+    "images": [
+      "/packages/kashmir-paradise.jpg"
+    ],
+    "price": {
+      "Flight + Innova": {
+        "capacity": 6,
+        "total": 32000
+      },
+      "Flight + Tempo": {
+        "capacity": 12,
+        "total": 48000
+      }
+    },
+    "inclusions": [
+      "Airport transfers in Kashmir",
+      "5 nights (hotel + 1 night houseboat)",
+      "Daily breakfast & dinner",
+      "Srinagar, Gulmarg, Pahalgam sightseeing",
+      "Shikara ride on Dal Lake"
+    ],
+    "exclusions": [
+      "Delhi-Srinagar flights",
+      "Gondola tickets",
+      "Pony rides",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Arrive Srinagar", "description": "Arrive Srinagar. Mughal Gardens — Nishat, Shalimar, Chashme Shahi. Evening shikara on Dal Lake." },
-      { "day": 2, "title": "Gulmarg Day Trip", "description": "Drive to Gulmarg (50 km). Gondola ride (Asia's highest). Skiing (winter), meadow walks (summer)." },
-      { "day": 3, "title": "Pahalgam Day Trip", "description": "Drive to Pahalgam (95 km). Aru Valley, Betaab Valley, Chandanwari. Lidder River walk." },
-      { "day": 4, "title": "Sonmarg Day Trip", "description": "Drive to Sonmarg (80 km). Thajiwas Glacier, gold meadows. Stunning Sindh Valley drive." },
-      { "day": 5, "title": "Dal Lake Houseboat", "description": "Houseboat stay. Floating market visit. Local Wazwan dinner. Evening on the lake." },
-      { "day": 6, "title": "Depart Srinagar", "description": "Morning shopping — pashmina, saffron, dry fruits. Transfer to airport." }
+      {
+        "day": 1,
+        "title": "Arrive Srinagar",
+        "description": "Arrive Srinagar. Mughal Gardens — Nishat, Shalimar, Chashme Shahi. Evening shikara on Dal Lake."
+      },
+      {
+        "day": 2,
+        "title": "Gulmarg Day Trip",
+        "description": "Drive to Gulmarg (50 km). Gondola ride (Asia's highest). Skiing (winter), meadow walks (summer)."
+      },
+      {
+        "day": 3,
+        "title": "Pahalgam Day Trip",
+        "description": "Drive to Pahalgam (95 km). Aru Valley, Betaab Valley, Chandanwari. Lidder River walk."
+      },
+      {
+        "day": 4,
+        "title": "Sonmarg Day Trip",
+        "description": "Drive to Sonmarg (80 km). Thajiwas Glacier, gold meadows. Stunning Sindh Valley drive."
+      },
+      {
+        "day": 5,
+        "title": "Dal Lake Houseboat",
+        "description": "Houseboat stay. Floating market visit. Local Wazwan dinner. Evening on the lake."
+      },
+      {
+        "day": 6,
+        "title": "Depart Srinagar",
+        "description": "Morning shopping — pashmina, saffron, dry fruits. Transfer to airport."
+      }
     ]
   },
   "ladakh-adventure": {
     "title": "Ladakh Road Trip from Delhi NCR",
     "description": "Epic Ladakh road trip from Ghaziabad & Delhi NCR. Pangong Lake, Nubra Valley, Khardung La, monasteries. Ultimate adventure from Indirapuram, Noida, Delhi.",
     "duration": "8 Nights / 9 Days",
-    "images": ["https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"],
-    "price": { "Flight + Innova": { "capacity": 6, "total": 48000 }, "Flight + Tempo": { "capacity": 12, "total": 72000 } },
-    "inclusions": ["Airport transfers in Leh", "8 nights accommodation", "Daily breakfast & dinner", "All permits", "Leh, Pangong, Nubra sightseeing", "Oxygen cylinder in vehicle"],
-    "exclusions": ["Delhi-Leh flights", "Lunch", "ATV/bike rentals", "Personal expenses"],
+    "images": [
+      "/packages/ladakh-adventure.jpg"
+    ],
+    "price": {
+      "Flight + Innova": {
+        "capacity": 6,
+        "total": 48000
+      },
+      "Flight + Tempo": {
+        "capacity": 12,
+        "total": 72000
+      }
+    },
+    "inclusions": [
+      "Airport transfers in Leh",
+      "8 nights accommodation",
+      "Daily breakfast & dinner",
+      "All permits",
+      "Leh, Pangong, Nubra sightseeing",
+      "Oxygen cylinder in vehicle"
+    ],
+    "exclusions": [
+      "Delhi-Leh flights",
+      "Lunch",
+      "ATV/bike rentals",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Arrive Leh", "description": "Arrive Leh airport. Rest & acclimatize (3,500m altitude). Evening Leh Market walk." },
-      { "day": 2, "title": "Leh Local", "description": "Leh Palace, Shanti Stupa, Hall of Fame, Sangam (Indus-Zanskar confluence)." },
-      { "day": 3, "title": "Leh to Nubra Valley", "description": "Drive over Khardung La (5,359m — world's highest motorable pass). Diskit Monastery, Hunder sand dunes, double-hump camel ride." },
-      { "day": 4, "title": "Nubra to Pangong", "description": "Drive to Pangong Lake via Shyok route. Stunning blue lake at 4,350m. Overnight lakeside." },
-      { "day": 5, "title": "Pangong to Leh", "description": "Sunrise at Pangong. Drive back to Leh via Chang La (5,360m)." },
-      { "day": 6, "title": "Hemis & Thiksey", "description": "Hemis Monastery, Thiksey Monastery, Stok Palace, Shey Palace." },
-      { "day": 7, "title": "Sham Valley", "description": "Magnetic Hill, Gurudwara Pathar Sahib, Alchi Monastery, Likir Monastery." },
-      { "day": 8, "title": "Tso Moriri Lake", "description": "Day trip to Tso Moriri Lake (4,522m). Remote high-altitude lake. Return to Leh." },
-      { "day": 9, "title": "Depart Leh", "description": "Transfer to Leh airport. Fly back to Delhi." }
+      {
+        "day": 1,
+        "title": "Arrive Leh",
+        "description": "Arrive Leh airport. Rest & acclimatize (3,500m altitude). Evening Leh Market walk."
+      },
+      {
+        "day": 2,
+        "title": "Leh Local",
+        "description": "Leh Palace, Shanti Stupa, Hall of Fame, Sangam (Indus-Zanskar confluence)."
+      },
+      {
+        "day": 3,
+        "title": "Leh to Nubra Valley",
+        "description": "Drive over Khardung La (5,359m — world's highest motorable pass). Diskit Monastery, Hunder sand dunes, double-hump camel ride."
+      },
+      {
+        "day": 4,
+        "title": "Nubra to Pangong",
+        "description": "Drive to Pangong Lake via Shyok route. Stunning blue lake at 4,350m. Overnight lakeside."
+      },
+      {
+        "day": 5,
+        "title": "Pangong to Leh",
+        "description": "Sunrise at Pangong. Drive back to Leh via Chang La (5,360m)."
+      },
+      {
+        "day": 6,
+        "title": "Hemis & Thiksey",
+        "description": "Hemis Monastery, Thiksey Monastery, Stok Palace, Shey Palace."
+      },
+      {
+        "day": 7,
+        "title": "Sham Valley",
+        "description": "Magnetic Hill, Gurudwara Pathar Sahib, Alchi Monastery, Likir Monastery."
+      },
+      {
+        "day": 8,
+        "title": "Tso Moriri Lake",
+        "description": "Day trip to Tso Moriri Lake (4,522m). Remote high-altitude lake. Return to Leh."
+      },
+      {
+        "day": 9,
+        "title": "Depart Leh",
+        "description": "Transfer to Leh airport. Fly back to Delhi."
+      }
     ]
   },
   "amritsar-golden-temple": {
     "title": "Amritsar Golden Temple Tour from Delhi NCR",
     "description": "Sacred Golden Temple & Wagah Border from Ghaziabad & Delhi NCR. Harmandir Sahib, Jallianwala Bagh, Wagah ceremony. Spiritual trip from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 10000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 15000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking", "Amritsar sightseeing"],
-    "exclusions": ["Lunch & dinner", "Personal expenses"],
+    "images": [
+      "/packages/amritsar-golden-temple.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 10000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 15000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Amritsar sightseeing"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Amritsar", "description": "Drive from Ghaziabad to Amritsar (470 km). Evening Golden Temple darshan. Langar." },
-      { "day": 2, "title": "Amritsar Sightseeing", "description": "Jallianwala Bagh, Partition Museum, Durgiana Temple. Afternoon Wagah Border ceremony. Night Golden Temple." },
-      { "day": 3, "title": "Amritsar to Delhi NCR", "description": "Morning shopping — phulkari, jutis. Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Amritsar",
+        "description": "Drive from Ghaziabad to Amritsar (470 km). Evening Golden Temple darshan. Langar."
+      },
+      {
+        "day": 2,
+        "title": "Amritsar Sightseeing",
+        "description": "Jallianwala Bagh, Partition Museum, Durgiana Temple. Afternoon Wagah Border ceremony. Night Golden Temple."
+      },
+      {
+        "day": 3,
+        "title": "Amritsar to Delhi NCR",
+        "description": "Morning shopping — phulkari, jutis. Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "darjeeling-gangtok": {
     "title": "Darjeeling & Gangtok Tour from Delhi NCR",
     "description": "Queen of Hills — Darjeeling — with Gangtok from Ghaziabad & Delhi NCR. Kanchenjunga sunrise, tea gardens, monasteries. For travelers from Indirapuram, Noida, Delhi.",
     "duration": "6 Nights / 7 Days",
-    "images": ["https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"],
-    "price": { "Flight + Innova": { "capacity": 6, "total": 35000 }, "Flight + Tempo": { "capacity": 12, "total": 52000 } },
-    "inclusions": ["Airport transfers", "6 nights accommodation", "Daily breakfast", "All permits", "Darjeeling & Gangtok sightseeing"],
-    "exclusions": ["Delhi-Bagdogra flights", "Lunch & dinner", "Ropeway/toy train tickets", "Personal expenses"],
+    "images": [
+      "/packages/darjeeling-gangtok.jpg"
+    ],
+    "price": {
+      "Flight + Innova": {
+        "capacity": 6,
+        "total": 35000
+      },
+      "Flight + Tempo": {
+        "capacity": 12,
+        "total": 52000
+      }
+    },
+    "inclusions": [
+      "Airport transfers",
+      "6 nights accommodation",
+      "Daily breakfast",
+      "All permits",
+      "Darjeeling & Gangtok sightseeing"
+    ],
+    "exclusions": [
+      "Delhi-Bagdogra flights",
+      "Lunch & dinner",
+      "Ropeway/toy train tickets",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Arrive Darjeeling", "description": "Fly to Bagdogra. Drive to Darjeeling (70 km). Evening Mall Road." },
-      { "day": 2, "title": "Darjeeling Sightseeing", "description": "Tiger Hill sunrise (Kanchenjunga view), Batasia Loop, Ghoom Monastery, Tea Garden visit, Toy Train ride." },
-      { "day": 3, "title": "Darjeeling Day 2", "description": "Himalayan Mountaineering Institute, Padmaja Naidu Zoo, Peace Pagoda, Rock Garden." },
-      { "day": 4, "title": "Darjeeling to Gangtok", "description": "Drive to Gangtok (100 km). Evening MG Marg walk." },
-      { "day": 5, "title": "Gangtok Sightseeing", "description": "Rumtek Monastery, Enchey Monastery, Ganesh Tok, Tashi Viewpoint, Flower Exhibition." },
-      { "day": 6, "title": "Tsomgo Lake & Baba Mandir", "description": "Day trip to Tsomgo Lake (3,753m) and Baba Harbhajan Singh Mandir. Yak rides." },
-      { "day": 7, "title": "Depart Gangtok", "description": "Drive to Bagdogra. Fly back to Delhi." }
+      {
+        "day": 1,
+        "title": "Arrive Darjeeling",
+        "description": "Fly to Bagdogra. Drive to Darjeeling (70 km). Evening Mall Road."
+      },
+      {
+        "day": 2,
+        "title": "Darjeeling Sightseeing",
+        "description": "Tiger Hill sunrise (Kanchenjunga view), Batasia Loop, Ghoom Monastery, Tea Garden visit, Toy Train ride."
+      },
+      {
+        "day": 3,
+        "title": "Darjeeling Day 2",
+        "description": "Himalayan Mountaineering Institute, Padmaja Naidu Zoo, Peace Pagoda, Rock Garden."
+      },
+      {
+        "day": 4,
+        "title": "Darjeeling to Gangtok",
+        "description": "Drive to Gangtok (100 km). Evening MG Marg walk."
+      },
+      {
+        "day": 5,
+        "title": "Gangtok Sightseeing",
+        "description": "Rumtek Monastery, Enchey Monastery, Ganesh Tok, Tashi Viewpoint, Flower Exhibition."
+      },
+      {
+        "day": 6,
+        "title": "Tsomgo Lake & Baba Mandir",
+        "description": "Day trip to Tsomgo Lake (3,753m) and Baba Harbhajan Singh Mandir. Yak rides."
+      },
+      {
+        "day": 7,
+        "title": "Depart Gangtok",
+        "description": "Drive to Bagdogra. Fly back to Delhi."
+      }
     ]
   },
   "meghalaya-shillong-cherrapunji": {
     "title": "Meghalaya Shillong & Cherrapunji from Delhi NCR",
     "description": "Scotland of the East — Meghalaya — from Ghaziabad & Delhi NCR. Living root bridges, wettest place on earth, crystal caves. Offbeat adventure from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
-    "images": ["https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"],
-    "price": { "Flight + Innova": { "capacity": 6, "total": 32000 }, "Flight + Tempo": { "capacity": 12, "total": 48000 } },
-    "inclusions": ["Airport transfers", "5 nights accommodation", "Daily breakfast", "All permits", "Shillong, Cherrapunji, Dawki sightseeing"],
-    "exclusions": ["Delhi-Guwahati flights", "Lunch & dinner", "Boating charges", "Personal expenses"],
+    "images": [
+      "/packages/meghalaya-shillong-cherrapunji.jpg"
+    ],
+    "price": {
+      "Flight + Innova": {
+        "capacity": 6,
+        "total": 32000
+      },
+      "Flight + Tempo": {
+        "capacity": 12,
+        "total": 48000
+      }
+    },
+    "inclusions": [
+      "Airport transfers",
+      "5 nights accommodation",
+      "Daily breakfast",
+      "All permits",
+      "Shillong, Cherrapunji, Dawki sightseeing"
+    ],
+    "exclusions": [
+      "Delhi-Guwahati flights",
+      "Lunch & dinner",
+      "Boating charges",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Arrive Shillong", "description": "Fly to Guwahati. Drive to Shillong (100 km). Evening Police Bazaar." },
-      { "day": 2, "title": "Shillong Sightseeing", "description": "Elephant Falls, Shillong Peak, Don Bosco Museum, Ward's Lake, Cathedral." },
-      { "day": 3, "title": "Cherrapunji", "description": "Drive to Cherrapunji (60 km). Nohkalikai Falls, Seven Sisters Falls, Mawsmai Cave, Eco Park." },
-      { "day": 4, "title": "Living Root Bridges", "description": "Trek to Double Decker Living Root Bridge (Nongriat). Natural wonders. Return to Cherrapunji." },
-      { "day": 5, "title": "Dawki & Mawlynnong", "description": "Crystal-clear Umngot River at Dawki. Boating. Mawlynnong — Asia's cleanest village. Return to Shillong." },
-      { "day": 6, "title": "Depart Shillong", "description": "Drive to Guwahati. Fly back to Delhi." }
+      {
+        "day": 1,
+        "title": "Arrive Shillong",
+        "description": "Fly to Guwahati. Drive to Shillong (100 km). Evening Police Bazaar."
+      },
+      {
+        "day": 2,
+        "title": "Shillong Sightseeing",
+        "description": "Elephant Falls, Shillong Peak, Don Bosco Museum, Ward's Lake, Cathedral."
+      },
+      {
+        "day": 3,
+        "title": "Cherrapunji",
+        "description": "Drive to Cherrapunji (60 km). Nohkalikai Falls, Seven Sisters Falls, Mawsmai Cave, Eco Park."
+      },
+      {
+        "day": 4,
+        "title": "Living Root Bridges",
+        "description": "Trek to Double Decker Living Root Bridge (Nongriat). Natural wonders. Return to Cherrapunji."
+      },
+      {
+        "day": 5,
+        "title": "Dawki & Mawlynnong",
+        "description": "Crystal-clear Umngot River at Dawki. Boating. Mawlynnong — Asia's cleanest village. Return to Shillong."
+      },
+      {
+        "day": 6,
+        "title": "Depart Shillong",
+        "description": "Drive to Guwahati. Fly back to Delhi."
+      }
     ]
   },
   "delhi-sightseeing-day": {
     "title": "Delhi Sightseeing Day Tour from Ghaziabad",
     "description": "Full day Delhi sightseeing from Ghaziabad & Indirapuram. Red Fort, India Gate, Qutub Minar, Lotus Temple, Akshardham. For visitors and families from Noida, Greater Noida, Delhi NCR.",
     "duration": "1 Day",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 2500 }, "Ertiga (6-seater)": { "capacity": 6, "total": 3200 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 4000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "Full day AC cab", "All tolls & parking", "Delhi circuit sightseeing"],
-    "exclusions": ["Monument entry tickets", "Meals", "Guide charges", "Personal expenses"],
+    "images": [
+      "/packages/delhi-sightseeing-day.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 2500
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 3200
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 4000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "Full day AC cab",
+      "All tolls & parking",
+      "Delhi circuit sightseeing"
+    ],
+    "exclusions": [
+      "Monument entry tickets",
+      "Meals",
+      "Guide charges",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi Full Day", "description": "Pickup from Ghaziabad. Red Fort, Jama Masjid, Chandni Chowk, Raj Ghat, India Gate, Parliament House, Rashtrapati Bhavan, Lotus Temple, Qutub Minar, Akshardham Temple. Drop back." }
+      {
+        "day": 1,
+        "title": "Delhi Full Day",
+        "description": "Pickup from Ghaziabad. Red Fort, Jama Masjid, Chandni Chowk, Raj Ghat, India Gate, Parliament House, Rashtrapati Bhavan, Lotus Temple, Qutub Minar, Akshardham Temple. Drop back."
+      }
     ]
   },
   "same-day-agra": {
     "title": "Same Day Agra Trip from Ghaziabad & Delhi NCR",
     "description": "Taj Mahal same-day trip from Ghaziabad & Delhi NCR. See the wonder of the world and return by evening. Quick trip from Indirapuram, Noida, Delhi.",
     "duration": "1 Day",
-    "images": ["https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 3500 }, "Ertiga (6-seater)": { "capacity": 6, "total": 4500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 5500 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "Full day AC cab", "All tolls & parking (Yamuna Expressway)"],
-    "exclusions": ["Taj Mahal entry ticket (₹50 Indian)", "Meals", "Guide charges", "Personal expenses"],
+    "images": [
+      "/packages/same-day-agra.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 3500
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 4500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 5500
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "Full day AC cab",
+      "All tolls & parking (Yamuna Expressway)"
+    ],
+    "exclusions": [
+      "Taj Mahal entry ticket (₹50 Indian)",
+      "Meals",
+      "Guide charges",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Ghaziabad — Agra — Ghaziabad", "description": "Early morning pickup from Ghaziabad. Drive to Agra via Yamuna Expressway (210 km, ~3 hrs). Taj Mahal, Agra Fort, Itmad-ud-Daulah. Drive back by evening." }
+      {
+        "day": 1,
+        "title": "Ghaziabad — Agra — Ghaziabad",
+        "description": "Early morning pickup from Ghaziabad. Drive to Agra via Yamuna Expressway (210 km, ~3 hrs). Taj Mahal, Agra Fort, Itmad-ud-Daulah. Drive back by evening."
+      }
     ]
   },
   "airport-transfer-igi": {
     "title": "Airport Transfer — IGI Airport from Ghaziabad & Indirapuram",
     "description": "Reliable 24/7 airport pickup & drop service from Indirapuram, Ghaziabad, Noida to IGI Airport Delhi. Professional drivers, clean AC cars, on-time guaranteed. Book Rio Travels India.",
     "duration": "One Way / Round Trip",
-    "images": ["https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 1200 }, "Ertiga (6-seater)": { "capacity": 6, "total": 1500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 1800 } },
-    "inclusions": ["Door-to-door pickup & drop", "AC vehicle", "Professional driver", "Flight tracking for pickups", "All tolls included", "24/7 availability"],
-    "exclusions": ["Waiting charges beyond 30 min", "Extra stops"],
+    "images": [
+      "/packages/airport-transfer-igi.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 1200
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 1500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 1800
+      }
+    },
+    "inclusions": [
+      "Door-to-door pickup & drop",
+      "AC vehicle",
+      "Professional driver",
+      "Flight tracking for pickups",
+      "All tolls included",
+      "24/7 availability"
+    ],
+    "exclusions": [
+      "Waiting charges beyond 30 min",
+      "Extra stops"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Airport Transfer", "description": "Pickup from your doorstep in Indirapuram/Ghaziabad/Noida. Comfortable AC ride to IGI Airport Terminal 1/2/3. Flight tracking for airport pickups — driver arrives before you land." }
+      {
+        "day": 1,
+        "title": "Airport Transfer",
+        "description": "Pickup from your doorstep in Indirapuram/Ghaziabad/Noida. Comfortable AC ride to IGI Airport Terminal 1/2/3. Flight tracking for airport pickups — driver arrives before you land."
+      }
     ]
   },
   "marriage-doli-service": {
     "title": "Marriage Doli & Wedding Car Service in Delhi NCR",
     "description": "Premium decorated wedding cars & marriage doli service across Indirapuram, Ghaziabad, Noida & Delhi NCR. Beautifully decorated vehicles, punctual service, ceremony-ready. Rio Travels India.",
     "duration": "As per event",
-    "images": ["https://images.unsplash.com/photo-1519741497674-611481863552?w=1280"],
-    "price": { "Decorated Sedan": { "capacity": 2, "total": 5000 }, "Decorated SUV": { "capacity": 6, "total": 8000 }, "Luxury Car (Mercedes-BMW)": { "capacity": 4, "total": 15000 } },
-    "inclusions": ["Beautifully decorated vehicle", "Professional uniformed driver", "Flower decoration", "Red carpet service", "Doli pickup & drop", "All areas in Delhi NCR"],
-    "exclusions": ["Extra decoration (custom)", "Waiting beyond 4 hours", "Outstation travel"],
+    "images": [
+      "/packages/marriage-doli-service.jpg"
+    ],
+    "price": {
+      "Decorated Sedan": {
+        "capacity": 2,
+        "total": 5000
+      },
+      "Decorated SUV": {
+        "capacity": 6,
+        "total": 8000
+      },
+      "Luxury Car (Mercedes-BMW)": {
+        "capacity": 4,
+        "total": 15000
+      }
+    },
+    "inclusions": [
+      "Beautifully decorated vehicle",
+      "Professional uniformed driver",
+      "Flower decoration",
+      "Red carpet service",
+      "Doli pickup & drop",
+      "All areas in Delhi NCR"
+    ],
+    "exclusions": [
+      "Extra decoration (custom)",
+      "Waiting beyond 4 hours",
+      "Outstation travel"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Wedding Day", "description": "Decorated car arrives at venue on time. Doli service for bride/groom. Photography-ready vehicle. Drop to wedding venue/airport/hotel. Covers all of Indirapuram, Ghaziabad, Noida, Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Wedding Day",
+        "description": "Decorated car arrives at venue on time. Doli service for bride/groom. Photography-ready vehicle. Drop to wedding venue/airport/hotel. Covers all of Indirapuram, Ghaziabad, Noida, Delhi NCR."
+      }
     ]
   },
   "corporate-cab-monthly": {
     "title": "Corporate Cab Service in Ghaziabad, Noida & Delhi NCR",
     "description": "Monthly corporate cab service for offices in Ghaziabad, Noida & Delhi NCR. Dedicated fleet, monthly billing, employee transport. Hassle-free corporate travel from Indirapuram. Rio Travels India.",
     "duration": "Monthly Contract",
-    "images": ["https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 25000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 32000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 40000 } },
-    "inclusions": ["Dedicated vehicle & driver", "Monthly billing", "Employee pickup & drop", "Airport transfers", "All fuel & maintenance", "24/7 support"],
-    "exclusions": ["Outstation trips (extra)", "Overtime beyond 10 hrs/day", "Toll charges outside NCR"],
+    "images": [
+      "/packages/corporate-cab-monthly.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 25000
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 32000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 40000
+      }
+    },
+    "inclusions": [
+      "Dedicated vehicle & driver",
+      "Monthly billing",
+      "Employee pickup & drop",
+      "Airport transfers",
+      "All fuel & maintenance",
+      "24/7 support"
+    ],
+    "exclusions": [
+      "Outstation trips (extra)",
+      "Overtime beyond 10 hrs/day",
+      "Toll charges outside NCR"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Corporate Service", "description": "Dedicated cab assigned to your company. Daily employee pickup from Indirapuram, Ghaziabad, Noida. Office drop & return. Monthly invoice. Covers all corporate travel needs in Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Corporate Service",
+        "description": "Dedicated cab assigned to your company. Daily employee pickup from Indirapuram, Ghaziabad, Noida. Office drop & return. Monthly invoice. Covers all corporate travel needs in Delhi NCR."
+      }
     ]
   }
 }

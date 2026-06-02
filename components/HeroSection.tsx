@@ -1,22 +1,32 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { Phone, ArrowRight, MapPin, Star } from "lucide-react";
+import { getSiteConfig } from "@/lib/packages";
 
-const heroImages = [
-  "https://images.unsplash.com/photo-1485433592409-9018e83a1f0d?q=80&w=1814&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1483982258113-b72862e6cff6?q=80&w=3456&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1482189349482-3defd547e0e9?q=80&w=2848&auto=format&fit=crop",
-];
+// Self-hosted cab/taxi hero image. Owner can override anytime from Firebase:
+// set siteConfig/heroImage to any image URL (no code deploy needed).
+const DEFAULT_HERO_IMAGE = "/hero-cab.jpg";
 
 export function HeroSection() {
+  const [heroImage, setHeroImage] = useState(DEFAULT_HERO_IMAGE);
+
+  useEffect(() => {
+    getSiteConfig().then((cfg) => {
+      if (cfg.heroImage && cfg.heroImage.trim()) {
+        setHeroImage(cfg.heroImage.trim());
+      }
+    });
+  }, []);
+
   return (
     <section className="relative min-h-[85vh] md:min-h-[90vh] flex items-center overflow-hidden">
-      {/* Background image with overlay */}
+      {/* Background image with overlay — editable via Firebase siteConfig/heroImage */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url('${heroImages[0]}')` }}
+        style={{ backgroundImage: `url('${heroImage}')` }}
       />
       <div className="absolute inset-0 bg-gradient-to-r from-blue-900/85 via-blue-800/70 to-blue-900/50" />
 

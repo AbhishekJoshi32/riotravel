@@ -2,6 +2,21 @@ import { ref, get } from "firebase/database";
 import { db } from "./firebase";
 import { localPackages } from "./local-packages";
 import { localReviews } from "./local-reviews";
+import { packageImages } from "./package-images";
+
+/**
+ * Override a package's hero image with the self-hosted, destination-accurate
+ * image in public/packages/ when one exists. This keeps images relatable and
+ * reliable regardless of what (often generic) image Firebase holds.
+ */
+function withCuratedImage<T extends { id: string; images?: string[] }>(pkg: T): T {
+  const curated = packageImages[pkg.id];
+  if (curated) {
+    const rest = (pkg.images || []).filter((src) => src !== curated);
+    return { ...pkg, images: [curated, ...rest] };
+  }
+  return pkg;
+}
 
 export interface Package {
   id: string;
@@ -22,10 +37,12 @@ export interface Package {
 }
 
 function getLocalPackages(): Package[] {
-  return Object.entries(localPackages).map(([key, val]) => ({
-    id: key,
-    ...val,
-  })) as Package[];
+  return Object.entries(localPackages).map(([key, val]) =>
+    withCuratedImage({
+      id: key,
+      ...val,
+    } as Package)
+  );
 }
 
 export async function getPackages(): Promise<Package[]> {
@@ -42,7 +59,7 @@ export async function getPackages(): Promise<Package[]> {
       // Merge: Firebase packages + local packages (local fills gaps)
       const fbIds = new Set(firebasePackages.map((p) => p.id));
       const localOnly = getLocalPackages().filter((p) => !fbIds.has(p.id));
-      return [...firebasePackages, ...localOnly];
+      return [...firebasePackages.map(withCuratedImage), ...localOnly];
     }
 
     // Firebase empty — return all local packages
@@ -59,22 +76,45 @@ export async function getPackageById(id: string): Promise<Package | null> {
     const snapshot = await get(packageRef);
 
     if (snapshot.exists()) {
-      return { id, ...snapshot.val() };
+      return withCuratedImage({ id, ...snapshot.val() } as Package);
     }
 
     // Fallback to local
     if (id in localPackages) {
-      return { id, ...localPackages[id] } as Package;
+      return withCuratedImage({ id, ...localPackages[id] } as Package);
     }
 
     return null;
   } catch (error) {
     console.error("Error fetching package, checking local:", error);
     if (id in localPackages) {
-      return { id, ...localPackages[id] } as Package;
+      return withCuratedImage({ id, ...localPackages[id] } as Package);
     }
     return null;
   }
+}
+
+export interface SiteConfig {
+  /** Homepage hero background image URL. Editable from Firebase: siteConfig/heroImage */
+  heroImage?: string;
+}
+
+/**
+ * Reads site-wide settings from Firebase `siteConfig`. Lets the owner change
+ * things like the homepage hero image at any time without a code deploy.
+ * Falls back to {} so callers can use their own local defaults.
+ */
+export async function getSiteConfig(): Promise<SiteConfig> {
+  try {
+    const cfgRef = ref(db, "siteConfig");
+    const snapshot = await get(cfgRef);
+    if (snapshot.exists()) {
+      return snapshot.val() as SiteConfig;
+    }
+  } catch (error) {
+    console.error("Error fetching site config, using defaults:", error);
+  }
+  return {};
 }
 
 export async function getTestimonials(): Promise<

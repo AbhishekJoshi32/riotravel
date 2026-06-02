@@ -22,6 +22,7 @@ const services = [
 const quickLinks = [
   { href: "/", label: "Home" },
   { href: "/packages", label: "Tour Packages" },
+  { href: "/taxi-services", label: "Taxi & Cab Services" },
   { href: "/contact", label: "Contact Us" },
 ];
 

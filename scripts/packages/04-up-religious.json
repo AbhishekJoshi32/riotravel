@@ -3,100 +3,361 @@
     "title": "Agra Taj Mahal Weekend from Ghaziabad & Delhi NCR",
     "description": "Visit the Taj Mahal on a quick Agra weekend from Ghaziabad & Delhi NCR. Agra Fort, Fatehpur Sikri, Mehtab Bagh. Perfect day/weekend trip from Indirapuram, Noida, Delhi.",
     "duration": "1 Night / 2 Days",
-    "images": ["https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 4500 }, "Ertiga (6-seater)": { "capacity": 6, "total": 5500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 7000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "1 night accommodation", "Breakfast", "All tolls & parking", "Agra sightseeing"],
-    "exclusions": ["Monument entry tickets (Taj ₹50 Indian)", "Lunch & dinner", "Guide charges", "Personal expenses"],
+    "images": [
+      "/packages/agra-taj-mahal-weekend.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 4500
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 5500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 7000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "1 night accommodation",
+      "Breakfast",
+      "All tolls & parking",
+      "Agra sightseeing"
+    ],
+    "exclusions": [
+      "Monument entry tickets (Taj ₹50 Indian)",
+      "Lunch & dinner",
+      "Guide charges",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Agra", "description": "Drive from Ghaziabad to Agra (210 km, ~3.5 hrs via Yamuna Expressway). Taj Mahal visit. Evening Mehtab Bagh sunset view." },
-      { "day": 2, "title": "Agra Fort & Return", "description": "Morning Agra Fort, Itmad-ud-Daulah (Baby Taj). Optional Fatehpur Sikri. Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Agra",
+        "description": "Drive from Ghaziabad to Agra (210 km, ~3.5 hrs via Yamuna Expressway). Taj Mahal visit. Evening Mehtab Bagh sunset view."
+      },
+      {
+        "day": 2,
+        "title": "Agra Fort & Return",
+        "description": "Morning Agra Fort, Itmad-ud-Daulah (Baby Taj). Optional Fatehpur Sikri. Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "mathura-vrindavan-darshan": {
     "title": "Mathura & Vrindavan Darshan from Ghaziabad & Delhi NCR",
     "description": "Sacred Mathura & Vrindavan pilgrimage from Delhi NCR. Birthplace of Lord Krishna. Banke Bihari, Prem Mandir, Krishna Janmabhoomi. For devotees from Indirapuram, Ghaziabad, Noida.",
     "duration": "1 Night / 2 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 4000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 5000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 6500 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "1 night accommodation", "Breakfast", "All tolls & parking", "Temple visit assistance"],
-    "exclusions": ["Lunch & dinner", "Puja donations", "Personal expenses"],
+    "images": [
+      "/packages/mathura-vrindavan-darshan.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 4000
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 5000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 6500
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "1 night accommodation",
+      "Breakfast",
+      "All tolls & parking",
+      "Temple visit assistance"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Puja donations",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Mathura-Vrindavan", "description": "Drive from Ghaziabad to Mathura (160 km). Krishna Janmabhoomi, Dwarkadhish Temple. Drive to Vrindavan — Banke Bihari, ISKCON Temple, Prem Mandir evening light show." },
-      { "day": 2, "title": "Vrindavan & Return", "description": "Morning Radha Vallabh Temple, Govind Dev Ji. Visit Goverdhaan Parvat. Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Mathura-Vrindavan",
+        "description": "Drive from Ghaziabad to Mathura (160 km). Krishna Janmabhoomi, Dwarkadhish Temple. Drive to Vrindavan — Banke Bihari, ISKCON Temple, Prem Mandir evening light show."
+      },
+      {
+        "day": 2,
+        "title": "Vrindavan & Return",
+        "description": "Morning Radha Vallabh Temple, Govind Dev Ji. Visit Goverdhaan Parvat. Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "agra-mathura-vrindavan-combo": {
     "title": "Agra, Mathura & Vrindavan Combo from Delhi NCR",
     "description": "Taj Mahal + Krishna's birthplace in one trip from Ghaziabad & Delhi NCR. Agra, Mathura & Vrindavan heritage-spiritual combo. From Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 7000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 8500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 10500 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking", "Agra, Mathura & Vrindavan sightseeing"],
-    "exclusions": ["Monument entry tickets", "Lunch & dinner", "Guide charges", "Personal expenses"],
+    "images": [
+      "/packages/agra-mathura-vrindavan-combo.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 7000
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 8500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 10500
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Agra, Mathura & Vrindavan sightseeing"
+    ],
+    "exclusions": [
+      "Monument entry tickets",
+      "Lunch & dinner",
+      "Guide charges",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Agra", "description": "Drive to Agra (210 km). Taj Mahal, Mehtab Bagh sunset. Overnight Agra." },
-      { "day": 2, "title": "Agra to Mathura-Vrindavan", "description": "Agra Fort morning. Drive to Mathura (60 km). Krishna Janmabhoomi. Vrindavan — Banke Bihari, Prem Mandir." },
-      { "day": 3, "title": "Vrindavan & Return", "description": "ISKCON Temple, Govind Dev Ji. Goverdhaan Parvat. Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Agra",
+        "description": "Drive to Agra (210 km). Taj Mahal, Mehtab Bagh sunset. Overnight Agra."
+      },
+      {
+        "day": 2,
+        "title": "Agra to Mathura-Vrindavan",
+        "description": "Agra Fort morning. Drive to Mathura (60 km). Krishna Janmabhoomi. Vrindavan — Banke Bihari, Prem Mandir."
+      },
+      {
+        "day": 3,
+        "title": "Vrindavan & Return",
+        "description": "ISKCON Temple, Govind Dev Ji. Goverdhaan Parvat. Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "varanasi-spiritual": {
     "title": "Varanasi Spiritual Tour from Ghaziabad & Delhi NCR",
     "description": "Kashi — the oldest living city — from Delhi NCR. Ganga Aarti, Kashi Vishwanath, boat ride at sunrise. Deep spiritual experience from Indirapuram, Ghaziabad, Noida.",
     "duration": "3 Nights / 4 Days",
-    "images": ["https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 14000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 20000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation", "Daily breakfast", "All tolls & parking", "Varanasi & Sarnath sightseeing", "Boat ride on Ganga"],
-    "exclusions": ["Lunch & dinner", "Puja charges", "Personal expenses", "Flight tickets (if flying)"],
+    "images": [
+      "/packages/varanasi-spiritual.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 14000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 20000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "3 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Varanasi & Sarnath sightseeing",
+      "Boat ride on Ganga"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Puja charges",
+      "Personal expenses",
+      "Flight tickets (if flying)"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Varanasi", "description": "Drive/fly from Ghaziabad to Varanasi (820 km). Evening Ganga Aarti at Dashashwamedh Ghat." },
-      { "day": 2, "title": "Varanasi Temples", "description": "Sunrise boat ride. Kashi Vishwanath Temple, Sankat Mochan, Tulsi Manas Mandir, Durga Temple. Ganga Aarti." },
-      { "day": 3, "title": "Sarnath Excursion", "description": "Visit Sarnath — where Buddha gave first sermon. Dhamek Stupa, Ashoka Pillar, museum. Afternoon silk weaving center." },
-      { "day": 4, "title": "Varanasi to Delhi NCR", "description": "Morning walk on ghats. Return to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Varanasi",
+        "description": "Drive/fly from Ghaziabad to Varanasi (820 km). Evening Ganga Aarti at Dashashwamedh Ghat."
+      },
+      {
+        "day": 2,
+        "title": "Varanasi Temples",
+        "description": "Sunrise boat ride. Kashi Vishwanath Temple, Sankat Mochan, Tulsi Manas Mandir, Durga Temple. Ganga Aarti."
+      },
+      {
+        "day": 3,
+        "title": "Sarnath Excursion",
+        "description": "Visit Sarnath — where Buddha gave first sermon. Dhamek Stupa, Ashoka Pillar, museum. Afternoon silk weaving center."
+      },
+      {
+        "day": 4,
+        "title": "Varanasi to Delhi NCR",
+        "description": "Morning walk on ghats. Return to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "ayodhya-ram-mandir": {
     "title": "Ayodhya Ram Mandir Darshan from Delhi NCR",
     "description": "Visit the magnificent Ram Mandir in Ayodhya from Ghaziabad & Delhi NCR. Sacred birthplace of Lord Ram. Pilgrimage for devotees from Indirapuram, Noida, Greater Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 10000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 12500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 15000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking", "Temple darshan assistance"],
-    "exclusions": ["Lunch & dinner", "Puja donations", "Personal expenses"],
+    "images": [
+      "/packages/ayodhya-ram-mandir.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 10000
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 12500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 15000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Temple darshan assistance"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Puja donations",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Ayodhya", "description": "Drive from Ghaziabad to Ayodhya (640 km). Evening Saryu Ghat Aarti." },
-      { "day": 2, "title": "Ayodhya Darshan", "description": "Ram Mandir darshan. Visit Hanuman Garhi, Kanak Bhawan, Nageshwarnath Temple, Treta Ke Thakur. Saryu boat ride." },
-      { "day": 3, "title": "Ayodhya to Delhi NCR", "description": "Morning at Saryu Ghat. Drive back to Ghaziabad/Delhi NCR (640 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Ayodhya",
+        "description": "Drive from Ghaziabad to Ayodhya (640 km). Evening Saryu Ghat Aarti."
+      },
+      {
+        "day": 2,
+        "title": "Ayodhya Darshan",
+        "description": "Ram Mandir darshan. Visit Hanuman Garhi, Kanak Bhawan, Nageshwarnath Temple, Treta Ke Thakur. Saryu boat ride."
+      },
+      {
+        "day": 3,
+        "title": "Ayodhya to Delhi NCR",
+        "description": "Morning at Saryu Ghat. Drive back to Ghaziabad/Delhi NCR (640 km)."
+      }
     ]
   },
   "prayagraj-triveni-sangam": {
     "title": "Prayagraj Triveni Sangam Tour from Delhi NCR",
     "description": "Visit the sacred Triveni Sangam in Prayagraj from Ghaziabad & Delhi NCR. Confluence of Ganga, Yamuna & Saraswati. Spiritual journey from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 11000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 16000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking", "Boat ride at Sangam"],
-    "exclusions": ["Lunch & dinner", "Puja charges", "Personal expenses"],
+    "images": [
+      "/packages/prayagraj-triveni-sangam.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 11000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 16000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Boat ride at Sangam"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Puja charges",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Prayagraj", "description": "Drive from Ghaziabad to Prayagraj (640 km). Evening river walk." },
-      { "day": 2, "title": "Prayagraj Darshan", "description": "Boat ride at Triveni Sangam. Allahabad Fort, Anand Bhawan (Nehru Museum), Hanuman Mandir, Patalpuri Temple." },
-      { "day": 3, "title": "Prayagraj to Delhi NCR", "description": "Morning Sangam dip. Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Prayagraj",
+        "description": "Drive from Ghaziabad to Prayagraj (640 km). Evening river walk."
+      },
+      {
+        "day": 2,
+        "title": "Prayagraj Darshan",
+        "description": "Boat ride at Triveni Sangam. Allahabad Fort, Anand Bhawan (Nehru Museum), Hanuman Mandir, Patalpuri Temple."
+      },
+      {
+        "day": 3,
+        "title": "Prayagraj to Delhi NCR",
+        "description": "Morning Sangam dip. Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "varanasi-ayodhya-prayagraj": {
     "title": "Varanasi, Ayodhya & Prayagraj Combo from Delhi NCR",
     "description": "Ultimate spiritual circuit — Varanasi, Ayodhya & Prayagraj — from Ghaziabad & Delhi NCR. Three holiest cities in one trip. For devotees from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
-    "images": ["https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1280"],
-    "price": { "Innova Crysta (6-seater)": { "capacity": 6, "total": 30000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 45000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "5 nights accommodation", "Daily breakfast", "All tolls & parking", "Boat rides", "Temple assistance"],
-    "exclusions": ["Lunch & dinner", "Puja donations", "Personal expenses", "Travel insurance"],
+    "images": [
+      "/packages/varanasi-ayodhya-prayagraj.jpg"
+    ],
+    "price": {
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 30000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 45000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "5 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Boat rides",
+      "Temple assistance"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Puja donations",
+      "Personal expenses",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Varanasi", "description": "Drive/fly to Varanasi. Evening Ganga Aarti." },
-      { "day": 2, "title": "Varanasi Darshan", "description": "Sunrise boat ride. Kashi Vishwanath, Sankat Mochan. Sarnath." },
-      { "day": 3, "title": "Varanasi to Prayagraj", "description": "Drive to Prayagraj (130 km). Triveni Sangam boat ride. Anand Bhawan." },
-      { "day": 4, "title": "Prayagraj to Ayodhya", "description": "Drive to Ayodhya (170 km). Evening Saryu Ghat Aarti." },
-      { "day": 5, "title": "Ayodhya Darshan", "description": "Ram Mandir, Hanuman Garhi, Kanak Bhawan. Saryu boat ride." },
-      { "day": 6, "title": "Ayodhya to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (640 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Varanasi",
+        "description": "Drive/fly to Varanasi. Evening Ganga Aarti."
+      },
+      {
+        "day": 2,
+        "title": "Varanasi Darshan",
+        "description": "Sunrise boat ride. Kashi Vishwanath, Sankat Mochan. Sarnath."
+      },
+      {
+        "day": 3,
+        "title": "Varanasi to Prayagraj",
+        "description": "Drive to Prayagraj (130 km). Triveni Sangam boat ride. Anand Bhawan."
+      },
+      {
+        "day": 4,
+        "title": "Prayagraj to Ayodhya",
+        "description": "Drive to Ayodhya (170 km). Evening Saryu Ghat Aarti."
+      },
+      {
+        "day": 5,
+        "title": "Ayodhya Darshan",
+        "description": "Ram Mandir, Hanuman Garhi, Kanak Bhawan. Saryu boat ride."
+      },
+      {
+        "day": 6,
+        "title": "Ayodhya to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR (640 km)."
+      }
     ]
   }
 }

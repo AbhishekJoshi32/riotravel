@@ -3,117 +3,418 @@
     "title": "Jaipur Pink City Tour from Ghaziabad & Delhi NCR",
     "description": "Magnificent Pink City — Jaipur — from Delhi NCR. Amber Fort, Hawa Mahal, City Palace, vibrant bazaars. Royal Rajasthani experience from Indirapuram, Ghaziabad, Noida.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 7500 }, "Ertiga (6-seater)": { "capacity": 6, "total": 9500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 11500 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking", "Jaipur sightseeing"],
-    "exclusions": ["Monument entry tickets", "Lunch & dinner", "Elephant ride", "Personal expenses"],
+    "images": [
+      "/packages/jaipur-pink-city.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 7500
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 9500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 11500
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Jaipur sightseeing"
+    ],
+    "exclusions": [
+      "Monument entry tickets",
+      "Lunch & dinner",
+      "Elephant ride",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Jaipur", "description": "Drive from Ghaziabad to Jaipur (280 km). Birla Mandir, Albert Hall Museum. Johari Bazaar." },
-      { "day": 2, "title": "Jaipur Sightseeing", "description": "Amber Fort, Jal Mahal, Nahargarh Fort, Hawa Mahal, City Palace, Jantar Mantar. Light & sound show." },
-      { "day": 3, "title": "Jaipur to Delhi NCR", "description": "Galtaji Temple (Monkey Temple). Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Jaipur",
+        "description": "Drive from Ghaziabad to Jaipur (280 km). Birla Mandir, Albert Hall Museum. Johari Bazaar."
+      },
+      {
+        "day": 2,
+        "title": "Jaipur Sightseeing",
+        "description": "Amber Fort, Jal Mahal, Nahargarh Fort, Hawa Mahal, City Palace, Jantar Mantar. Light & sound show."
+      },
+      {
+        "day": 3,
+        "title": "Jaipur to Delhi NCR",
+        "description": "Galtaji Temple (Monkey Temple). Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "khatu-shyam-darshan": {
     "title": "Khatu Shyam Ji Darshan from Ghaziabad & Delhi NCR",
     "description": "Sacred pilgrimage to Khatu Shyam Ji Temple from Delhi NCR. Visit Barbarik temple with Salasar Balaji & Rani Sati Dadi. Devotional trip from Indirapuram, Ghaziabad, Noida.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 8000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 10000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 12000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking", "Temple darshan assistance"],
-    "exclusions": ["Lunch & dinner", "Puja donations", "Personal expenses"],
+    "images": [
+      "/packages/khatu-shyam-darshan.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 8000
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 10000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 12000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Temple darshan assistance"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Puja donations",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Khatu Shyam", "description": "Drive from Ghaziabad to Khatu Shyam Ji (330 km). Evening darshan & Aarti." },
-      { "day": 2, "title": "Salasar Balaji & Rani Sati", "description": "Morning darshan. Drive to Salasar Balaji (80 km). Visit Rani Sati Dadi Temple in Jhunjhunu." },
-      { "day": 3, "title": "Return to Delhi NCR", "description": "Morning at leisure. Drive back to Ghaziabad/Delhi NCR (330 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Khatu Shyam",
+        "description": "Drive from Ghaziabad to Khatu Shyam Ji (330 km). Evening darshan & Aarti."
+      },
+      {
+        "day": 2,
+        "title": "Salasar Balaji & Rani Sati",
+        "description": "Morning darshan. Drive to Salasar Balaji (80 km). Visit Rani Sati Dadi Temple in Jhunjhunu."
+      },
+      {
+        "day": 3,
+        "title": "Return to Delhi NCR",
+        "description": "Morning at leisure. Drive back to Ghaziabad/Delhi NCR (330 km)."
+      }
     ]
   },
   "udaipur-city-of-lakes": {
     "title": "Udaipur City of Lakes Tour from Delhi NCR",
     "description": "Romantic Udaipur — City of Lakes — from Ghaziabad & Delhi NCR. Lake Pichola, City Palace, Jag Mandir. Perfect honeymoon & couple trip from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 14000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 20000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation", "Daily breakfast", "All tolls & parking", "Udaipur sightseeing"],
-    "exclusions": ["Lunch & dinner", "Boat rides", "Entry tickets", "Personal expenses"],
+    "images": [
+      "/packages/udaipur-city-of-lakes.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 14000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 20000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "3 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Udaipur sightseeing"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Boat rides",
+      "Entry tickets",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Udaipur", "description": "Drive/fly to Udaipur. Evening Lake Pichola sunset boat ride." },
-      { "day": 2, "title": "Udaipur Sightseeing", "description": "City Palace, Jagdish Temple, Saheliyon Ki Bari, Fateh Sagar Lake, Sajjangarh Palace." },
-      { "day": 3, "title": "Day Trip — Chittorgarh / Kumbhalgarh", "description": "Visit Chittorgarh Fort or Kumbhalgarh Fort & Ranakpur Jain Temples." },
-      { "day": 4, "title": "Udaipur to Delhi NCR", "description": "Return to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Udaipur",
+        "description": "Drive/fly to Udaipur. Evening Lake Pichola sunset boat ride."
+      },
+      {
+        "day": 2,
+        "title": "Udaipur Sightseeing",
+        "description": "City Palace, Jagdish Temple, Saheliyon Ki Bari, Fateh Sagar Lake, Sajjangarh Palace."
+      },
+      {
+        "day": 3,
+        "title": "Day Trip — Chittorgarh / Kumbhalgarh",
+        "description": "Visit Chittorgarh Fort or Kumbhalgarh Fort & Ranakpur Jain Temples."
+      },
+      {
+        "day": 4,
+        "title": "Udaipur to Delhi NCR",
+        "description": "Return to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "jaisalmer-desert-safari": {
     "title": "Jaisalmer Desert Safari from Delhi NCR",
     "description": "Golden City — Jaisalmer — desert safari from Ghaziabad & Delhi NCR. Camel rides, sand dunes, Sonar Qila, Patwon Ki Haveli. Rajasthani adventure from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Innova Crysta (6-seater)": { "capacity": 6, "total": 24000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 38000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation (1 night desert camp)", "Daily breakfast & dinner", "Desert safari with camel ride", "All tolls & parking"],
-    "exclusions": ["Lunch", "Jeep safari (extra)", "Personal expenses"],
+    "images": [
+      "/packages/jaisalmer-desert-safari.jpg"
+    ],
+    "price": {
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 24000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 38000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "3 nights accommodation (1 night desert camp)",
+      "Daily breakfast & dinner",
+      "Desert safari with camel ride",
+      "All tolls & parking"
+    ],
+    "exclusions": [
+      "Lunch",
+      "Jeep safari (extra)",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Jaisalmer", "description": "Drive/train to Jaisalmer. Evening Gadisar Lake." },
-      { "day": 2, "title": "Jaisalmer Sightseeing", "description": "Sonar Qila (Golden Fort), Patwon Ki Haveli, Salim Singh Ki Haveli, Nathmal Ki Haveli." },
-      { "day": 3, "title": "Sam Sand Dunes Safari", "description": "Drive to Sam Sand Dunes. Camel safari, desert sunset. Rajasthani folk music & dance. Desert camp overnight." },
-      { "day": 4, "title": "Jaisalmer to Delhi NCR", "description": "Sunrise on dunes. Return to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Jaisalmer",
+        "description": "Drive/train to Jaisalmer. Evening Gadisar Lake."
+      },
+      {
+        "day": 2,
+        "title": "Jaisalmer Sightseeing",
+        "description": "Sonar Qila (Golden Fort), Patwon Ki Haveli, Salim Singh Ki Haveli, Nathmal Ki Haveli."
+      },
+      {
+        "day": 3,
+        "title": "Sam Sand Dunes Safari",
+        "description": "Drive to Sam Sand Dunes. Camel safari, desert sunset. Rajasthani folk music & dance. Desert camp overnight."
+      },
+      {
+        "day": 4,
+        "title": "Jaisalmer to Delhi NCR",
+        "description": "Sunrise on dunes. Return to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "jodhpur-blue-city": {
     "title": "Jodhpur Blue City Tour from Delhi NCR",
     "description": "Majestic Jodhpur — Blue City — from Ghaziabad & Delhi NCR. Mehrangarh Fort, Umaid Bhawan, blue-painted old city. For history lovers from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 11000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 16000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking"],
-    "exclusions": ["Fort entry tickets", "Lunch & dinner", "Personal expenses"],
+    "images": [
+      "/packages/jodhpur-blue-city.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 11000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 16000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking"
+    ],
+    "exclusions": [
+      "Fort entry tickets",
+      "Lunch & dinner",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Jodhpur", "description": "Drive from Ghaziabad to Jodhpur (600 km). Evening Sardar Market." },
-      { "day": 2, "title": "Jodhpur Sightseeing", "description": "Mehrangarh Fort, Jaswant Thada, Umaid Bhawan Palace, Mandore Gardens, Clock Tower. Blue city walk." },
-      { "day": 3, "title": "Jodhpur to Delhi NCR", "description": "Return to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Jodhpur",
+        "description": "Drive from Ghaziabad to Jodhpur (600 km). Evening Sardar Market."
+      },
+      {
+        "day": 2,
+        "title": "Jodhpur Sightseeing",
+        "description": "Mehrangarh Fort, Jaswant Thada, Umaid Bhawan Palace, Mandore Gardens, Clock Tower. Blue city walk."
+      },
+      {
+        "day": 3,
+        "title": "Jodhpur to Delhi NCR",
+        "description": "Return to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "pushkar-ajmer": {
     "title": "Pushkar & Ajmer Spiritual Tour from Delhi NCR",
     "description": "Sacred Pushkar & Ajmer from Ghaziabad & Delhi NCR. Brahma Temple, Pushkar Lake, Ajmer Sharif Dargah. Spiritual journey from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 8500 }, "Ertiga (6-seater)": { "capacity": 6, "total": 10500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 12500 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking"],
-    "exclusions": ["Lunch & dinner", "Puja donations", "Personal expenses"],
+    "images": [
+      "/packages/pushkar-ajmer.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 8500
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 10500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 12500
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Puja donations",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Ajmer/Pushkar", "description": "Drive from Ghaziabad to Pushkar (400 km). Evening Pushkar Lake Aarti." },
-      { "day": 2, "title": "Pushkar & Ajmer", "description": "Brahma Temple, Pushkar Lake, Savitri Temple. Drive to Ajmer — Ajmer Sharif Dargah, Ana Sagar Lake." },
-      { "day": 3, "title": "Return to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (400 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Ajmer/Pushkar",
+        "description": "Drive from Ghaziabad to Pushkar (400 km). Evening Pushkar Lake Aarti."
+      },
+      {
+        "day": 2,
+        "title": "Pushkar & Ajmer",
+        "description": "Brahma Temple, Pushkar Lake, Savitri Temple. Drive to Ajmer — Ajmer Sharif Dargah, Ana Sagar Lake."
+      },
+      {
+        "day": 3,
+        "title": "Return to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR (400 km)."
+      }
     ]
   },
   "mount-abu-retreat": {
     "title": "Mount Abu Hill Station from Delhi NCR",
     "description": "Rajasthan's only hill station — Mount Abu — from Ghaziabad & Delhi NCR. Dilwara Jain Temples, Nakki Lake, sunset point. Cool escape from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 13000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 19000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation", "Daily breakfast", "All tolls & parking", "Mount Abu sightseeing"],
-    "exclusions": ["Lunch & dinner", "Boat rides", "Personal expenses"],
+    "images": [
+      "/packages/mount-abu-retreat.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 13000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 19000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "3 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Mount Abu sightseeing"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Boat rides",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Mount Abu", "description": "Drive from Ghaziabad to Mount Abu (750 km). Evening Nakki Lake." },
-      { "day": 2, "title": "Mount Abu Sightseeing", "description": "Dilwara Jain Temples, Guru Shikhar, Sunset Point, Achalgarh Fort, Trevor's Tank." },
-      { "day": 3, "title": "Leisure / Wildlife", "description": "Mount Abu Wildlife Sanctuary. Nakki Lake boating. Peace Park." },
-      { "day": 4, "title": "Mount Abu to Delhi NCR", "description": "Return to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Mount Abu",
+        "description": "Drive from Ghaziabad to Mount Abu (750 km). Evening Nakki Lake."
+      },
+      {
+        "day": 2,
+        "title": "Mount Abu Sightseeing",
+        "description": "Dilwara Jain Temples, Guru Shikhar, Sunset Point, Achalgarh Fort, Trevor's Tank."
+      },
+      {
+        "day": 3,
+        "title": "Leisure / Wildlife",
+        "description": "Mount Abu Wildlife Sanctuary. Nakki Lake boating. Peace Park."
+      },
+      {
+        "day": 4,
+        "title": "Mount Abu to Delhi NCR",
+        "description": "Return to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "golden-triangle": {
     "title": "Golden Triangle Tour (Delhi-Agra-Jaipur) from Delhi NCR",
     "description": "India's iconic Golden Triangle — Delhi, Agra & Jaipur — from Ghaziabad & Delhi NCR. Taj Mahal, Amber Fort, Red Fort. Must-do circuit for tourists from Indirapuram, Noida, Delhi.",
     "duration": "4 Nights / 5 Days",
-    "images": ["https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 12000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 15000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 18000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "4 nights accommodation", "Daily breakfast", "All tolls & parking", "Delhi, Agra & Jaipur sightseeing"],
-    "exclusions": ["Monument entry tickets", "Lunch & dinner", "Guide charges", "Personal expenses"],
+    "images": [
+      "/packages/golden-triangle.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 12000
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 15000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 18000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "4 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Delhi, Agra & Jaipur sightseeing"
+    ],
+    "exclusions": [
+      "Monument entry tickets",
+      "Lunch & dinner",
+      "Guide charges",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi Sightseeing", "description": "Pickup from Ghaziabad. Red Fort, Jama Masjid, Chandni Chowk, India Gate, Qutub Minar." },
-      { "day": 2, "title": "Delhi to Agra", "description": "Drive to Agra (210 km). Taj Mahal at sunset. Evening Mehtab Bagh." },
-      { "day": 3, "title": "Agra to Jaipur", "description": "Agra Fort, Itmad-ud-Daulah. Drive to Jaipur (240 km) via Fatehpur Sikri." },
-      { "day": 4, "title": "Jaipur Sightseeing", "description": "Amber Fort, Hawa Mahal, City Palace, Jantar Mantar, Nahargarh Fort." },
-      { "day": 5, "title": "Jaipur to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (280 km)." }
+      {
+        "day": 1,
+        "title": "Delhi Sightseeing",
+        "description": "Pickup from Ghaziabad. Red Fort, Jama Masjid, Chandni Chowk, India Gate, Qutub Minar."
+      },
+      {
+        "day": 2,
+        "title": "Delhi to Agra",
+        "description": "Drive to Agra (210 km). Taj Mahal at sunset. Evening Mehtab Bagh."
+      },
+      {
+        "day": 3,
+        "title": "Agra to Jaipur",
+        "description": "Agra Fort, Itmad-ud-Daulah. Drive to Jaipur (240 km) via Fatehpur Sikri."
+      },
+      {
+        "day": 4,
+        "title": "Jaipur Sightseeing",
+        "description": "Amber Fort, Hawa Mahal, City Palace, Jantar Mantar, Nahargarh Fort."
+      },
+      {
+        "day": 5,
+        "title": "Jaipur to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR (280 km)."
+      }
     ]
   }
 }

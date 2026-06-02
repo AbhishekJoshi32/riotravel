@@ -12,6 +12,7 @@ const today = new Date().toISOString().split("T")[0];
 const staticPages = [
   { loc: "/", priority: "1.0", changefreq: "weekly" },
   { loc: "/packages", priority: "0.9", changefreq: "weekly" },
+  { loc: "/taxi-services", priority: "0.9", changefreq: "weekly" },
   { loc: "/contact", priority: "0.8", changefreq: "monthly" },
 ];
 

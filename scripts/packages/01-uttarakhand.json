@@ -3,217 +3,824 @@
     "title": "Adi Kailash & Om Parvat Yatra from Delhi NCR",
     "description": "Sacred Adi Kailash & Om Parvat Yatra from Ghaziabad & Delhi NCR. Breathtaking Himalayan landscapes, the miraculous Om symbol on snow, and Parvati Sarovar. For devotees and adventurers from Indirapuram, Noida, Delhi.",
     "duration": "9 Nights / 10 Days",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Om_Parvat.jpg/1280px-Om_Parvat.jpg"],
-    "price": { "Innova Crysta (6-seater)": { "capacity": 6, "total": 52000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 78000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "All toll taxes, parking & driver allowances", "9 nights hotel accommodation (twin sharing)", "Daily breakfast & dinner", "Inner Line Permit assistance", "Local sightseeing as per itinerary", "Experienced Himalayan driver"],
-    "exclusions": ["Lunch", "Personal expenses & tips", "Pony / porter charges", "Travel insurance"],
+    "images": [
+      "/packages/adi-kailash-yatra.jpg"
+    ],
+    "price": {
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 52000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 78000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "All toll taxes, parking & driver allowances",
+      "9 nights hotel accommodation (twin sharing)",
+      "Daily breakfast & dinner",
+      "Inner Line Permit assistance",
+      "Local sightseeing as per itinerary",
+      "Experienced Himalayan driver"
+    ],
+    "exclusions": [
+      "Lunch",
+      "Personal expenses & tips",
+      "Pony / porter charges",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Haldwani", "description": "Early morning pickup from Ghaziabad/Indirapuram. Drive to Haldwani (300 km, ~7 hrs). Overnight stay." },
-      { "day": 2, "title": "Haldwani to Dharchula", "description": "Drive to Dharchula (295 km, ~10 hrs) via Almora, Bageshwar. Overnight stay." },
-      { "day": 3, "title": "Dharchula to Gunji", "description": "Drive to Gunji (90 km, ~5 hrs) via Tawaghat and Narayan Ashram. Kali River valley views." },
-      { "day": 4, "title": "Gunji to Adi Kailash Base", "description": "Trek/drive to Jolingkong. Witness Adi Kailash reflection in Parvati Sarovar. Return to Gunji." },
-      { "day": 5, "title": "Om Parvat Viewpoint", "description": "Drive to Nabi Dang for views of Om Parvat — natural Om symbol on snow. Return to Gunji." },
-      { "day": 6, "title": "Gunji to Budhi", "description": "Drive to Budhi. Enjoy Himalayan landscapes. Visit local temples." },
-      { "day": 7, "title": "Budhi to Dharchula", "description": "Return to Dharchula. Evening free for local market." },
-      { "day": 8, "title": "Dharchula to Almora", "description": "Drive to Almora (200 km). Visit Kasar Devi Temple, sunset views." },
-      { "day": 9, "title": "Almora to Haldwani", "description": "Visit Jageshwar Dham (ancient Shiva temples). Drive to Haldwani." },
-      { "day": 10, "title": "Haldwani to Delhi NCR", "description": "Return to Ghaziabad/Delhi NCR (300 km). Drop at doorstep." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Haldwani",
+        "description": "Early morning pickup from Ghaziabad/Indirapuram. Drive to Haldwani (300 km, ~7 hrs). Overnight stay."
+      },
+      {
+        "day": 2,
+        "title": "Haldwani to Dharchula",
+        "description": "Drive to Dharchula (295 km, ~10 hrs) via Almora, Bageshwar. Overnight stay."
+      },
+      {
+        "day": 3,
+        "title": "Dharchula to Gunji",
+        "description": "Drive to Gunji (90 km, ~5 hrs) via Tawaghat and Narayan Ashram. Kali River valley views."
+      },
+      {
+        "day": 4,
+        "title": "Gunji to Adi Kailash Base",
+        "description": "Trek/drive to Jolingkong. Witness Adi Kailash reflection in Parvati Sarovar. Return to Gunji."
+      },
+      {
+        "day": 5,
+        "title": "Om Parvat Viewpoint",
+        "description": "Drive to Nabi Dang for views of Om Parvat — natural Om symbol on snow. Return to Gunji."
+      },
+      {
+        "day": 6,
+        "title": "Gunji to Budhi",
+        "description": "Drive to Budhi. Enjoy Himalayan landscapes. Visit local temples."
+      },
+      {
+        "day": 7,
+        "title": "Budhi to Dharchula",
+        "description": "Return to Dharchula. Evening free for local market."
+      },
+      {
+        "day": 8,
+        "title": "Dharchula to Almora",
+        "description": "Drive to Almora (200 km). Visit Kasar Devi Temple, sunset views."
+      },
+      {
+        "day": 9,
+        "title": "Almora to Haldwani",
+        "description": "Visit Jageshwar Dham (ancient Shiva temples). Drive to Haldwani."
+      },
+      {
+        "day": 10,
+        "title": "Haldwani to Delhi NCR",
+        "description": "Return to Ghaziabad/Delhi NCR (300 km). Drop at doorstep."
+      }
     ]
   },
   "gangotri-dham-yatra": {
     "title": "Gangotri Dham Yatra from Ghaziabad & Delhi NCR",
     "description": "Visit the sacred origin of River Ganga at Gangotri Dham from Delhi NCR. Stunning Himalayan terrain, one of the Char Dham destinations. For families and devotees from Indirapuram, Noida, Greater Noida.",
     "duration": "5 Nights / 6 Days",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Gangotri_Temple_2013-10-10_12-07.jpg/1280px-Gangotri_Temple_2013-10-10_12-07.jpg"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 18500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 26000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 42000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "All toll taxes & parking", "5 nights hotel accommodation", "Daily breakfast & dinner", "Gangotri Temple darshan assistance"],
-    "exclusions": ["Lunch", "Personal expenses", "Puja donations", "Travel insurance"],
+    "images": [
+      "/packages/gangotri-dham-yatra.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 18500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 26000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 42000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "All toll taxes & parking",
+      "5 nights hotel accommodation",
+      "Daily breakfast & dinner",
+      "Gangotri Temple darshan assistance"
+    ],
+    "exclusions": [
+      "Lunch",
+      "Personal expenses",
+      "Puja donations",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Mussoorie", "description": "Pickup from Ghaziabad. Drive to Mussoorie (280 km). Evening Mall Road walk." },
-      { "day": 2, "title": "Mussoorie to Uttarkashi", "description": "Drive to Uttarkashi (145 km). Visit Vishwanath Temple." },
-      { "day": 3, "title": "Uttarkashi to Gangotri", "description": "Drive to Gangotri (100 km). Temple darshan, Surya Kund, Bhagirath Shila. Evening Ganga Aarti." },
-      { "day": 4, "title": "Gaumukh Excursion", "description": "Optional trek to Gaumukh (18 km round) — actual source of Ganga at Gangotri Glacier." },
-      { "day": 5, "title": "Gangotri to Haridwar", "description": "Drive to Haridwar (240 km). Famous Ganga Aarti at Har Ki Pauri." },
-      { "day": 6, "title": "Haridwar to Delhi NCR", "description": "Visit Mansa Devi. Drive back to Ghaziabad/Delhi NCR (210 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Mussoorie",
+        "description": "Pickup from Ghaziabad. Drive to Mussoorie (280 km). Evening Mall Road walk."
+      },
+      {
+        "day": 2,
+        "title": "Mussoorie to Uttarkashi",
+        "description": "Drive to Uttarkashi (145 km). Visit Vishwanath Temple."
+      },
+      {
+        "day": 3,
+        "title": "Uttarkashi to Gangotri",
+        "description": "Drive to Gangotri (100 km). Temple darshan, Surya Kund, Bhagirath Shila. Evening Ganga Aarti."
+      },
+      {
+        "day": 4,
+        "title": "Gaumukh Excursion",
+        "description": "Optional trek to Gaumukh (18 km round) — actual source of Ganga at Gangotri Glacier."
+      },
+      {
+        "day": 5,
+        "title": "Gangotri to Haridwar",
+        "description": "Drive to Haridwar (240 km). Famous Ganga Aarti at Har Ki Pauri."
+      },
+      {
+        "day": 6,
+        "title": "Haridwar to Delhi NCR",
+        "description": "Visit Mansa Devi. Drive back to Ghaziabad/Delhi NCR (210 km)."
+      }
     ]
   },
   "yamunotri-dham-yatra": {
     "title": "Yamunotri Dham Yatra from Ghaziabad & Delhi NCR",
     "description": "Sacred Yamunotri Dham Yatra — source of River Yamuna — from Delhi NCR. Garhwal Himalayas pilgrimage for devotees from Indirapuram, Noida, Greater Noida.",
     "duration": "5 Nights / 6 Days",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Yamunotri_temple.jpg/1280px-Yamunotri_temple.jpg"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 17500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 25000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 40000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "All tolls & parking", "5 nights accommodation", "Daily breakfast & dinner", "Darshan assistance", "Pony/palki booking assistance"],
-    "exclusions": ["Lunch", "Pony/palki charges (₹2,500–4,000)", "Personal expenses", "Travel insurance"],
+    "images": [
+      "/packages/yamunotri-dham-yatra.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 17500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 25000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 40000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "All tolls & parking",
+      "5 nights accommodation",
+      "Daily breakfast & dinner",
+      "Darshan assistance",
+      "Pony/palki booking assistance"
+    ],
+    "exclusions": [
+      "Lunch",
+      "Pony/palki charges (₹2,500–4,000)",
+      "Personal expenses",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Mussoorie", "description": "Pickup from Ghaziabad. Drive to Mussoorie (280 km)." },
-      { "day": 2, "title": "Mussoorie to Barkot", "description": "Drive to Barkot (120 km) via Purola. Visit Lakhamandal Temple." },
-      { "day": 3, "title": "Barkot to Yamunotri & back", "description": "Drive to Janki Chatti. Trek 6 km to Yamunotri Temple. Surya Kund hot spring. Return to Barkot." },
-      { "day": 4, "title": "Barkot to Dehradun", "description": "Drive to Dehradun (180 km). Robber's Cave, Sahastradhara." },
-      { "day": 5, "title": "Dehradun to Haridwar", "description": "Drive to Haridwar (55 km). Har Ki Pauri, Chandi Devi. Ganga Aarti." },
-      { "day": 6, "title": "Haridwar to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (210 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Mussoorie",
+        "description": "Pickup from Ghaziabad. Drive to Mussoorie (280 km)."
+      },
+      {
+        "day": 2,
+        "title": "Mussoorie to Barkot",
+        "description": "Drive to Barkot (120 km) via Purola. Visit Lakhamandal Temple."
+      },
+      {
+        "day": 3,
+        "title": "Barkot to Yamunotri & back",
+        "description": "Drive to Janki Chatti. Trek 6 km to Yamunotri Temple. Surya Kund hot spring. Return to Barkot."
+      },
+      {
+        "day": 4,
+        "title": "Barkot to Dehradun",
+        "description": "Drive to Dehradun (180 km). Robber's Cave, Sahastradhara."
+      },
+      {
+        "day": 5,
+        "title": "Dehradun to Haridwar",
+        "description": "Drive to Haridwar (55 km). Har Ki Pauri, Chandi Devi. Ganga Aarti."
+      },
+      {
+        "day": 6,
+        "title": "Haridwar to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR (210 km)."
+      }
     ]
   },
   "char-dham-yatra": {
     "title": "Char Dham Yatra Complete Package from Delhi NCR",
     "description": "Complete Char Dham — Yamunotri, Gangotri, Kedarnath & Badrinath — from Ghaziabad & Delhi NCR. The ultimate Hindu pilgrimage. Comfortable transport from Indirapuram, Noida, Greater Noida.",
     "duration": "11 Nights / 12 Days",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Kedarnath_Temple_2019.jpg/1280px-Kedarnath_Temple_2019.jpg"],
-    "price": { "Innova Crysta (6-seater)": { "capacity": 6, "total": 68000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 98000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "11 nights accommodation", "Daily breakfast & dinner", "All tolls, parking & driver charges", "Temple darshan assistance at all 4 dhams"],
-    "exclusions": ["Helicopter tickets for Kedarnath", "Pony/palki/doli charges", "Lunch & personal expenses", "Travel insurance"],
+    "images": [
+      "/packages/char-dham-yatra.jpg"
+    ],
+    "price": {
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 68000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 98000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "11 nights accommodation",
+      "Daily breakfast & dinner",
+      "All tolls, parking & driver charges",
+      "Temple darshan assistance at all 4 dhams"
+    ],
+    "exclusions": [
+      "Helicopter tickets for Kedarnath",
+      "Pony/palki/doli charges",
+      "Lunch & personal expenses",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Haridwar", "description": "Pickup from Ghaziabad. Drive to Haridwar (210 km). Ganga Aarti." },
-      { "day": 2, "title": "Haridwar to Barkot", "description": "Drive to Barkot (215 km) via Dehradun & Mussoorie." },
-      { "day": 3, "title": "Yamunotri Darshan", "description": "Drive to Janki Chatti. Trek to Yamunotri Temple. Darshan & Surya Kund." },
-      { "day": 4, "title": "Barkot to Uttarkashi", "description": "Drive to Uttarkashi (100 km). Visit Vishwanath Temple." },
-      { "day": 5, "title": "Gangotri Darshan", "description": "Drive to Gangotri (100 km). Temple darshan, Bhagirath Shila." },
-      { "day": 6, "title": "Uttarkashi to Guptkashi", "description": "Drive to Guptkashi (220 km). Visit Ardh Narishwar Temple." },
-      { "day": 7, "title": "Kedarnath Darshan", "description": "Drive to Sonprayag. Trek 16 km / helicopter to Kedarnath. Jyotirlinga darshan." },
-      { "day": 8, "title": "Guptkashi to Badrinath", "description": "Drive to Badrinath (215 km). Evening darshan & Aarti." },
-      { "day": 9, "title": "Badrinath to Rudraprayag", "description": "Morning darshan. Visit Mana Village. Drive to Rudraprayag (160 km)." },
-      { "day": 10, "title": "Rudraprayag to Rishikesh", "description": "Drive to Rishikesh (140 km). Laxman Jhula, Triveni Ghat Aarti." },
-      { "day": 11, "title": "Rishikesh to Haridwar", "description": "Morning yoga. Drive to Haridwar. Final Ganga Aarti." },
-      { "day": 12, "title": "Haridwar to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (210 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Haridwar",
+        "description": "Pickup from Ghaziabad. Drive to Haridwar (210 km). Ganga Aarti."
+      },
+      {
+        "day": 2,
+        "title": "Haridwar to Barkot",
+        "description": "Drive to Barkot (215 km) via Dehradun & Mussoorie."
+      },
+      {
+        "day": 3,
+        "title": "Yamunotri Darshan",
+        "description": "Drive to Janki Chatti. Trek to Yamunotri Temple. Darshan & Surya Kund."
+      },
+      {
+        "day": 4,
+        "title": "Barkot to Uttarkashi",
+        "description": "Drive to Uttarkashi (100 km). Visit Vishwanath Temple."
+      },
+      {
+        "day": 5,
+        "title": "Gangotri Darshan",
+        "description": "Drive to Gangotri (100 km). Temple darshan, Bhagirath Shila."
+      },
+      {
+        "day": 6,
+        "title": "Uttarkashi to Guptkashi",
+        "description": "Drive to Guptkashi (220 km). Visit Ardh Narishwar Temple."
+      },
+      {
+        "day": 7,
+        "title": "Kedarnath Darshan",
+        "description": "Drive to Sonprayag. Trek 16 km / helicopter to Kedarnath. Jyotirlinga darshan."
+      },
+      {
+        "day": 8,
+        "title": "Guptkashi to Badrinath",
+        "description": "Drive to Badrinath (215 km). Evening darshan & Aarti."
+      },
+      {
+        "day": 9,
+        "title": "Badrinath to Rudraprayag",
+        "description": "Morning darshan. Visit Mana Village. Drive to Rudraprayag (160 km)."
+      },
+      {
+        "day": 10,
+        "title": "Rudraprayag to Rishikesh",
+        "description": "Drive to Rishikesh (140 km). Laxman Jhula, Triveni Ghat Aarti."
+      },
+      {
+        "day": 11,
+        "title": "Rishikesh to Haridwar",
+        "description": "Morning yoga. Drive to Haridwar. Final Ganga Aarti."
+      },
+      {
+        "day": 12,
+        "title": "Haridwar to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR (210 km)."
+      }
     ]
   },
   "kedarnath-badrinath-do-dham": {
     "title": "Kedarnath & Badrinath Do Dham Yatra from Delhi NCR",
     "description": "Do Dham Yatra — Kedarnath & Badrinath — from Ghaziabad & Delhi NCR. Shorter but deeply spiritual pilgrimage for devotees from Indirapuram, Noida, Greater Noida.",
     "duration": "7 Nights / 8 Days",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Kedarnath_Temple_2019.jpg/1280px-Kedarnath_Temple_2019.jpg"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 28000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 42000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 65000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "7 nights accommodation", "Daily breakfast & dinner", "All tolls & parking", "Temple darshan assistance"],
-    "exclusions": ["Kedarnath helicopter tickets", "Pony/palki charges", "Lunch & personal expenses", "Travel insurance"],
+    "images": [
+      "/packages/kedarnath-badrinath-do-dham.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 28000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 42000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 65000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "7 nights accommodation",
+      "Daily breakfast & dinner",
+      "All tolls & parking",
+      "Temple darshan assistance"
+    ],
+    "exclusions": [
+      "Kedarnath helicopter tickets",
+      "Pony/palki charges",
+      "Lunch & personal expenses",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Haridwar", "description": "Pickup from Ghaziabad. Drive to Haridwar. Ganga Aarti." },
-      { "day": 2, "title": "Haridwar to Guptkashi", "description": "Drive to Guptkashi (235 km). Visit Ardh Narishwar Temple." },
-      { "day": 3, "title": "Kedarnath Darshan", "description": "Drive to Sonprayag. Trek/helicopter to Kedarnath. Evening darshan." },
-      { "day": 4, "title": "Kedarnath to Guptkashi", "description": "Morning darshan. Return to Guptkashi." },
-      { "day": 5, "title": "Guptkashi to Badrinath", "description": "Drive to Badrinath (215 km). Evening temple darshan." },
-      { "day": 6, "title": "Badrinath to Rudraprayag", "description": "Morning darshan. Mana Village. Drive to Rudraprayag." },
-      { "day": 7, "title": "Rudraprayag to Rishikesh", "description": "Drive to Rishikesh. Laxman Jhula, Ram Jhula. Evening Aarti." },
-      { "day": 8, "title": "Rishikesh to Delhi NCR", "description": "Return to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Haridwar",
+        "description": "Pickup from Ghaziabad. Drive to Haridwar. Ganga Aarti."
+      },
+      {
+        "day": 2,
+        "title": "Haridwar to Guptkashi",
+        "description": "Drive to Guptkashi (235 km). Visit Ardh Narishwar Temple."
+      },
+      {
+        "day": 3,
+        "title": "Kedarnath Darshan",
+        "description": "Drive to Sonprayag. Trek/helicopter to Kedarnath. Evening darshan."
+      },
+      {
+        "day": 4,
+        "title": "Kedarnath to Guptkashi",
+        "description": "Morning darshan. Return to Guptkashi."
+      },
+      {
+        "day": 5,
+        "title": "Guptkashi to Badrinath",
+        "description": "Drive to Badrinath (215 km). Evening temple darshan."
+      },
+      {
+        "day": 6,
+        "title": "Badrinath to Rudraprayag",
+        "description": "Morning darshan. Mana Village. Drive to Rudraprayag."
+      },
+      {
+        "day": 7,
+        "title": "Rudraprayag to Rishikesh",
+        "description": "Drive to Rishikesh. Laxman Jhula, Ram Jhula. Evening Aarti."
+      },
+      {
+        "day": 8,
+        "title": "Rishikesh to Delhi NCR",
+        "description": "Return to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "rishikesh-adventure-weekend": {
     "title": "Rishikesh Adventure Weekend from Ghaziabad & Delhi NCR",
     "description": "Thrilling Rishikesh weekend from Delhi NCR. Rafting, camping by Ganga, bungee jumping. For groups and families from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 7500 }, "Ertiga (6-seater)": { "capacity": 6, "total": 9500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 11000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights riverside camping", "All meals", "White water rafting (16 km)", "Bonfire & music night", "All tolls & parking"],
-    "exclusions": ["Bungee jumping, zip-line (extra)", "Personal expenses", "Travel insurance"],
+    "images": [
+      "/packages/rishikesh-adventure-weekend.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 7500
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 9500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 11000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights riverside camping",
+      "All meals",
+      "White water rafting (16 km)",
+      "Bonfire & music night",
+      "All tolls & parking"
+    ],
+    "exclusions": [
+      "Bungee jumping, zip-line (extra)",
+      "Personal expenses",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Rishikesh", "description": "Pickup from Ghaziabad. Drive to Rishikesh (240 km). Riverside camp check-in. Bonfire." },
-      { "day": 2, "title": "Adventure Day", "description": "White water rafting (16 km). Visit Laxman Jhula, Beatles Ashram. Ganga Aarti." },
-      { "day": 3, "title": "Rishikesh to Delhi NCR", "description": "Morning yoga. Optional cliff jumping. Drive back." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Rishikesh",
+        "description": "Pickup from Ghaziabad. Drive to Rishikesh (240 km). Riverside camp check-in. Bonfire."
+      },
+      {
+        "day": 2,
+        "title": "Adventure Day",
+        "description": "White water rafting (16 km). Visit Laxman Jhula, Beatles Ashram. Ganga Aarti."
+      },
+      {
+        "day": 3,
+        "title": "Rishikesh to Delhi NCR",
+        "description": "Morning yoga. Optional cliff jumping. Drive back."
+      }
     ]
   },
   "haridwar-rishikesh-pilgrimage": {
     "title": "Haridwar & Rishikesh Spiritual Tour from Delhi NCR",
     "description": "Haridwar & Rishikesh pilgrimage from Ghaziabad & Delhi NCR. Ancient temples, Ganga Aarti, spiritual capital. For families from Indirapuram, Noida, Greater Noida.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 6500 }, "Ertiga (6-seater)": { "capacity": 6, "total": 8500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 10000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking", "Temple visits"],
-    "exclusions": ["Lunch & dinner", "Boat rides, puja charges", "Personal expenses"],
+    "images": [
+      "/packages/haridwar-rishikesh-pilgrimage.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 6500
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 8500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 10000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Temple visits"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Boat rides, puja charges",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Haridwar", "description": "Drive to Haridwar (210 km). Mansa Devi, Chandi Devi. Evening Ganga Aarti." },
-      { "day": 2, "title": "Haridwar to Rishikesh", "description": "Drive to Rishikesh. Laxman Jhula, Neelkanth Mahadev. Evening Parmarth Aarti." },
-      { "day": 3, "title": "Rishikesh to Delhi NCR", "description": "Morning yoga. Triveni Ghat. Drive back (240 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Haridwar",
+        "description": "Drive to Haridwar (210 km). Mansa Devi, Chandi Devi. Evening Ganga Aarti."
+      },
+      {
+        "day": 2,
+        "title": "Haridwar to Rishikesh",
+        "description": "Drive to Rishikesh. Laxman Jhula, Neelkanth Mahadev. Evening Parmarth Aarti."
+      },
+      {
+        "day": 3,
+        "title": "Rishikesh to Delhi NCR",
+        "description": "Morning yoga. Triveni Ghat. Drive back (240 km)."
+      }
     ]
   },
   "nainital-family-trip": {
     "title": "Nainital Family Trip from Ghaziabad & Delhi NCR",
     "description": "Refreshing Nainital family getaway from Delhi NCR. Boating on Naini Lake, cable car, mountain views. For families from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
-    "images": ["https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 9000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 12000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 14500 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation", "Daily breakfast", "All tolls & parking", "Nainital sightseeing"],
-    "exclusions": ["Lunch & dinner", "Boating, cable car tickets", "Personal expenses"],
+    "images": [
+      "/packages/nainital-family-trip.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 9000
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 12000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 14500
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "3 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking",
+      "Nainital sightseeing"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Boating, cable car tickets",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Nainital", "description": "Drive to Nainital (310 km). Evening boating on Naini Lake." },
-      { "day": 2, "title": "Nainital Sightseeing", "description": "Snow View Point, Naina Devi Temple, Tiffin Top, Eco Cave Gardens, Mall Road." },
-      { "day": 3, "title": "Bhimtal & Sattal", "description": "Day trip to Bhimtal, Sattal, Naukuchiatal. Return to Nainital." },
-      { "day": 4, "title": "Nainital to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (310 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Nainital",
+        "description": "Drive to Nainital (310 km). Evening boating on Naini Lake."
+      },
+      {
+        "day": 2,
+        "title": "Nainital Sightseeing",
+        "description": "Snow View Point, Naina Devi Temple, Tiffin Top, Eco Cave Gardens, Mall Road."
+      },
+      {
+        "day": 3,
+        "title": "Bhimtal & Sattal",
+        "description": "Day trip to Bhimtal, Sattal, Naukuchiatal. Return to Nainital."
+      },
+      {
+        "day": 4,
+        "title": "Nainital to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR (310 km)."
+      }
     ]
   },
   "mussoorie-weekend": {
     "title": "Mussoorie Weekend Getaway from Ghaziabad & Delhi NCR",
     "description": "Queen of Hills — Mussoorie — weekend from Delhi NCR. Mall Road, Kempty Falls, Himalayan views. Quick getaway from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 7000 }, "Ertiga (6-seater)": { "capacity": 6, "total": 9000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 11000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights accommodation", "Daily breakfast", "All tolls & parking"],
-    "exclusions": ["Lunch & dinner", "Entry tickets", "Personal expenses"],
+    "images": [
+      "/packages/mussoorie-weekend.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 7000
+      },
+      "Ertiga (6-seater)": {
+        "capacity": 6,
+        "total": 9000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 11000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights accommodation",
+      "Daily breakfast",
+      "All tolls & parking"
+    ],
+    "exclusions": [
+      "Lunch & dinner",
+      "Entry tickets",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Mussoorie", "description": "Drive to Mussoorie (280 km). Evening Mall Road stroll." },
-      { "day": 2, "title": "Mussoorie Sightseeing", "description": "Kempty Falls, Gun Hill, Company Garden, Camel's Back Road, Cloud's End." },
-      { "day": 3, "title": "Mussoorie to Delhi NCR", "description": "Visit Lal Tibba. Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Mussoorie",
+        "description": "Drive to Mussoorie (280 km). Evening Mall Road stroll."
+      },
+      {
+        "day": 2,
+        "title": "Mussoorie Sightseeing",
+        "description": "Kempty Falls, Gun Hill, Company Garden, Camel's Back Road, Cloud's End."
+      },
+      {
+        "day": 3,
+        "title": "Mussoorie to Delhi NCR",
+        "description": "Visit Lal Tibba. Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "auli-skiing": {
     "title": "Auli Skiing & Snow Trip from Delhi NCR",
     "description": "India's premier skiing destination — Auli — from Ghaziabad & Delhi NCR. Asia's longest cable car, snow peaks, skiing slopes. For adventurers from Indirapuram, Noida, Delhi.",
     "duration": "4 Nights / 5 Days",
-    "images": ["https://images.unsplash.com/photo-1551524559-8af4e6624178?w=1280"],
-    "price": { "Innova Crysta (6-seater)": { "capacity": 6, "total": 22000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 35000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "4 nights accommodation", "Daily breakfast & dinner", "All tolls & parking", "Auli cable car ride"],
-    "exclusions": ["Skiing equipment rental", "Lunch & personal expenses", "Travel insurance"],
+    "images": [
+      "/packages/auli-skiing.jpg"
+    ],
+    "price": {
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 22000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 35000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "4 nights accommodation",
+      "Daily breakfast & dinner",
+      "All tolls & parking",
+      "Auli cable car ride"
+    ],
+    "exclusions": [
+      "Skiing equipment rental",
+      "Lunch & personal expenses",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Rishikesh", "description": "Drive to Rishikesh (240 km)." },
-      { "day": 2, "title": "Rishikesh to Joshimath", "description": "Drive to Joshimath (255 km) via Devprayag, Rudraprayag." },
-      { "day": 3, "title": "Joshimath to Auli", "description": "Cable car to Auli (4 km). Skiing, snow activities, Nanda Devi views." },
-      { "day": 4, "title": "Auli to Rishikesh", "description": "Morning skiing. Return to Rishikesh." },
-      { "day": 5, "title": "Rishikesh to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Rishikesh",
+        "description": "Drive to Rishikesh (240 km)."
+      },
+      {
+        "day": 2,
+        "title": "Rishikesh to Joshimath",
+        "description": "Drive to Joshimath (255 km) via Devprayag, Rudraprayag."
+      },
+      {
+        "day": 3,
+        "title": "Joshimath to Auli",
+        "description": "Cable car to Auli (4 km). Skiing, snow activities, Nanda Devi views."
+      },
+      {
+        "day": 4,
+        "title": "Auli to Rishikesh",
+        "description": "Morning skiing. Return to Rishikesh."
+      },
+      {
+        "day": 5,
+        "title": "Rishikesh to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "chopta-tungnath-trek": {
     "title": "Chopta Tungnath Chandrashila Trek from Delhi NCR",
     "description": "Trek to Tungnath — world's highest Shiva temple — and Chandrashila summit from Ghaziabad & Delhi NCR. 360° Himalayan views. For trekkers from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
-    "images": ["https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 10000 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 15000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "3 nights accommodation", "All meals during trek", "All tolls & parking", "Trek guide"],
-    "exclusions": ["Personal trekking gear", "Personal expenses", "Travel insurance"],
+    "images": [
+      "/packages/chopta-tungnath-trek.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 10000
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 15000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "3 nights accommodation",
+      "All meals during trek",
+      "All tolls & parking",
+      "Trek guide"
+    ],
+    "exclusions": [
+      "Personal trekking gear",
+      "Personal expenses",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Chopta", "description": "Drive to Chopta (400 km) via Rishikesh & Rudraprayag." },
-      { "day": 2, "title": "Tungnath & Chandrashila", "description": "Trek 3.5 km to Tungnath (3,680m). Continue 1.5 km to Chandrashila summit (4,000m). 360° panorama." },
-      { "day": 3, "title": "Chopta to Rishikesh", "description": "Drive to Rishikesh (170 km). Laxman Jhula." },
-      { "day": 4, "title": "Rishikesh to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Chopta",
+        "description": "Drive to Chopta (400 km) via Rishikesh & Rudraprayag."
+      },
+      {
+        "day": 2,
+        "title": "Tungnath & Chandrashila",
+        "description": "Trek 3.5 km to Tungnath (3,680m). Continue 1.5 km to Chandrashila summit (4,000m). 360° panorama."
+      },
+      {
+        "day": 3,
+        "title": "Chopta to Rishikesh",
+        "description": "Drive to Rishikesh (170 km). Laxman Jhula."
+      },
+      {
+        "day": 4,
+        "title": "Rishikesh to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "jim-corbett-safari": {
     "title": "Jim Corbett National Park Safari from Delhi NCR",
     "description": "Wildlife safari at Jim Corbett from Ghaziabad & Delhi NCR. Royal Bengal Tigers, elephants, exotic birds. For nature lovers from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
-    "images": ["https://images.unsplash.com/photo-1535338454528-1b5a4f159ef0?w=1280"],
-    "price": { "Swift Dzire (4-seater)": { "capacity": 4, "total": 8500 }, "Innova Crysta (6-seater)": { "capacity": 6, "total": 12000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "2 nights resort", "All meals", "1 Jeep Safari", "All tolls & parking"],
-    "exclusions": ["Additional safaris", "Elephant rides", "Camera fees", "Personal expenses"],
+    "images": [
+      "/packages/jim-corbett-safari.jpg"
+    ],
+    "price": {
+      "Swift Dzire (4-seater)": {
+        "capacity": 4,
+        "total": 8500
+      },
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 12000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "2 nights resort",
+      "All meals",
+      "1 Jeep Safari",
+      "All tolls & parking"
+    ],
+    "exclusions": [
+      "Additional safaris",
+      "Elephant rides",
+      "Camera fees",
+      "Personal expenses"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Corbett", "description": "Drive to Jim Corbett (260 km). Jungle resort check-in. Bonfire." },
-      { "day": 2, "title": "Jungle Safari", "description": "Morning jeep safari. Afternoon Corbett Museum & Garjia Temple." },
-      { "day": 3, "title": "Corbett to Delhi NCR", "description": "Morning bird watching. Drive back to Ghaziabad/Delhi NCR." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Corbett",
+        "description": "Drive to Jim Corbett (260 km). Jungle resort check-in. Bonfire."
+      },
+      {
+        "day": 2,
+        "title": "Jungle Safari",
+        "description": "Morning jeep safari. Afternoon Corbett Museum & Garjia Temple."
+      },
+      {
+        "day": 3,
+        "title": "Corbett to Delhi NCR",
+        "description": "Morning bird watching. Drive back to Ghaziabad/Delhi NCR."
+      }
     ]
   },
   "valley-of-flowers": {
     "title": "Valley of Flowers Trek from Ghaziabad & Delhi NCR",
     "description": "UNESCO World Heritage Valley of Flowers trek from Delhi NCR. Alpine flowers, glacial valleys, Hemkund Sahib. For nature lovers from Indirapuram, Ghaziabad, Noida.",
     "duration": "6 Nights / 7 Days",
-    "images": ["https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=1280"],
-    "price": { "Innova Crysta (6-seater)": { "capacity": 6, "total": 28000 }, "Tempo Traveller (12-seater)": { "capacity": 12, "total": 42000 } },
-    "inclusions": ["Pickup & drop from Ghaziabad / Delhi NCR", "6 nights accommodation", "All meals during trek", "Trek guide & permits", "All tolls & parking"],
-    "exclusions": ["Personal trekking gear", "Mules/porters", "Personal expenses", "Travel insurance"],
+    "images": [
+      "/packages/valley-of-flowers.jpg"
+    ],
+    "price": {
+      "Innova Crysta (6-seater)": {
+        "capacity": 6,
+        "total": 28000
+      },
+      "Tempo Traveller (12-seater)": {
+        "capacity": 12,
+        "total": 42000
+      }
+    },
+    "inclusions": [
+      "Pickup & drop from Ghaziabad / Delhi NCR",
+      "6 nights accommodation",
+      "All meals during trek",
+      "Trek guide & permits",
+      "All tolls & parking"
+    ],
+    "exclusions": [
+      "Personal trekking gear",
+      "Mules/porters",
+      "Personal expenses",
+      "Travel insurance"
+    ],
     "itinerary": [
-      { "day": 1, "title": "Delhi NCR to Rishikesh", "description": "Drive to Rishikesh (240 km)." },
-      { "day": 2, "title": "Rishikesh to Joshimath", "description": "Drive to Joshimath (255 km)." },
-      { "day": 3, "title": "Govindghat to Ghangaria", "description": "Drive to Govindghat. Trek 10 km to Ghangaria." },
-      { "day": 4, "title": "Valley of Flowers", "description": "Trek 4 km to Valley of Flowers. 600+ flower species. Return to Ghangaria." },
-      { "day": 5, "title": "Hemkund Sahib", "description": "Trek 6 km to Hemkund Sahib (4,329m). Glacial lake. Return." },
-      { "day": 6, "title": "Ghangaria to Joshimath", "description": "Trek back. Drive to Joshimath." },
-      { "day": 7, "title": "Joshimath to Delhi NCR", "description": "Drive back to Ghaziabad/Delhi NCR (495 km)." }
+      {
+        "day": 1,
+        "title": "Delhi NCR to Rishikesh",
+        "description": "Drive to Rishikesh (240 km)."
+      },
+      {
+        "day": 2,
+        "title": "Rishikesh to Joshimath",
+        "description": "Drive to Joshimath (255 km)."
+      },
+      {
+        "day": 3,
+        "title": "Govindghat to Ghangaria",
+        "description": "Drive to Govindghat. Trek 10 km to Ghangaria."
+      },
+      {
+        "day": 4,
+        "title": "Valley of Flowers",
+        "description": "Trek 4 km to Valley of Flowers. 600+ flower species. Return to Ghangaria."
+      },
+      {
+        "day": 5,
+        "title": "Hemkund Sahib",
+        "description": "Trek 6 km to Hemkund Sahib (4,329m). Glacial lake. Return."
+      },
+      {
+        "day": 6,
+        "title": "Ghangaria to Joshimath",
+        "description": "Trek back. Drive to Joshimath."
+      },
+      {
+        "day": 7,
+        "title": "Joshimath to Delhi NCR",
+        "description": "Drive back to Ghaziabad/Delhi NCR (495 km)."
+      }
     ]
   }
 }

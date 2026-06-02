@@ -6,7 +6,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Sacred Adi Kailash & Om Parvat Yatra from Ghaziabad & Delhi NCR. Breathtaking Himalayan landscapes, the miraculous Om symbol on snow, and Parvati Sarovar. For devotees and adventurers from Indirapuram, Noida, Delhi.",
     "duration": "9 Nights / 10 Days",
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Om_Parvat.jpg/1280px-Om_Parvat.jpg"
+      "/packages/adi-kailash-yatra.jpg"
     ],
     "price": {
       "Innova Crysta (6-seater)": {
@@ -91,7 +91,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Visit the sacred origin of River Ganga at Gangotri Dham from Delhi NCR. Stunning Himalayan terrain, one of the Char Dham destinations. For families and devotees from Indirapuram, Noida, Greater Noida.",
     "duration": "5 Nights / 6 Days",
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Gangotri_Temple_2013-10-10_12-07.jpg/1280px-Gangotri_Temple_2013-10-10_12-07.jpg"
+      "/packages/gangotri-dham-yatra.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -158,7 +158,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Sacred Yamunotri Dham Yatra — source of River Yamuna — from Delhi NCR. Garhwal Himalayas pilgrimage for devotees from Indirapuram, Noida, Greater Noida.",
     "duration": "5 Nights / 6 Days",
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Yamunotri_temple.jpg/1280px-Yamunotri_temple.jpg"
+      "/packages/yamunotri-dham-yatra.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -226,7 +226,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Complete Char Dham — Yamunotri, Gangotri, Kedarnath & Badrinath — from Ghaziabad & Delhi NCR. The ultimate Hindu pilgrimage. Comfortable transport from Indirapuram, Noida, Greater Noida.",
     "duration": "11 Nights / 12 Days",
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Kedarnath_Temple_2019.jpg/1280px-Kedarnath_Temple_2019.jpg"
+      "/packages/char-dham-yatra.jpg"
     ],
     "price": {
       "Innova Crysta (6-seater)": {
@@ -319,7 +319,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Do Dham Yatra — Kedarnath & Badrinath — from Ghaziabad & Delhi NCR. Shorter but deeply spiritual pilgrimage for devotees from Indirapuram, Noida, Greater Noida.",
     "duration": "7 Nights / 8 Days",
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Kedarnath_Temple_2019.jpg/1280px-Kedarnath_Temple_2019.jpg"
+      "/packages/kedarnath-badrinath-do-dham.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -396,7 +396,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Thrilling Rishikesh weekend from Delhi NCR. Rafting, camping by Ganga, bungee jumping. For groups and families from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1280"
+      "/packages/rishikesh-adventure-weekend.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -448,7 +448,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Haridwar & Rishikesh pilgrimage from Ghaziabad & Delhi NCR. Ancient temples, Ganga Aarti, spiritual capital. For families from Indirapuram, Noida, Greater Noida.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=1280"
+      "/packages/haridwar-rishikesh-pilgrimage.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -499,7 +499,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Refreshing Nainital family getaway from Delhi NCR. Boating on Naini Lake, cable car, mountain views. For families from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=1280"
+      "/packages/nainital-family-trip.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -555,7 +555,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Queen of Hills — Mussoorie — weekend from Delhi NCR. Mall Road, Kempty Falls, Himalayan views. Quick getaway from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1280"
+      "/packages/mussoorie-weekend.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -605,7 +605,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "India's premier skiing destination — Auli — from Ghaziabad & Delhi NCR. Asia's longest cable car, snow peaks, skiing slopes. For adventurers from Indirapuram, Noida, Delhi.",
     "duration": "4 Nights / 5 Days",
     "images": [
-      "https://images.unsplash.com/photo-1551524559-8af4e6624178?w=1280"
+      "/packages/auli-skiing.jpg"
     ],
     "price": {
       "Innova Crysta (6-seater)": {
@@ -662,7 +662,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Trek to Tungnath — world's highest Shiva temple — and Chandrashila summit from Ghaziabad & Delhi NCR. 360° Himalayan views. For trekkers from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=1280"
+      "/packages/chopta-tungnath-trek.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -714,7 +714,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Wildlife safari at Jim Corbett from Ghaziabad & Delhi NCR. Royal Bengal Tigers, elephants, exotic birds. For nature lovers from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1535338454528-1b5a4f159ef0?w=1280"
+      "/packages/jim-corbett-safari.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -762,7 +762,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "UNESCO World Heritage Valley of Flowers trek from Delhi NCR. Alpine flowers, glacial valleys, Hemkund Sahib. For nature lovers from Indirapuram, Ghaziabad, Noida.",
     "duration": "6 Nights / 7 Days",
     "images": [
-      "https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=1280"
+      "/packages/valley-of-flowers.jpg"
     ],
     "price": {
       "Innova Crysta (6-seater)": {
@@ -830,7 +830,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Soar over Himalayan valleys at Bir Billing — India's paragliding capital — from Ghaziabad & Delhi NCR. World-class paragliding, Tibetan monasteries, mountain cafes. For thrill-seekers from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1503220317266-8c3444e87e78?w=1280"
+      "/packages/bir-billing-paragliding.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -882,7 +882,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Explore Dharamshala & McLeodganj — home of Dalai Lama — from Delhi NCR. Tibetan culture, Triund trek, Bhagsu waterfall, Kangra Valley. For travelers from Indirapuram, Ghaziabad, Noida.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1573408259889-e93bed8d0d27?w=1280"
+      "/packages/dharamshala-mcleodganj.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -938,7 +938,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Adventure-packed Manali from Delhi NCR. Solang Valley, Rohtang Pass, Old Manali, Hadimba Temple. For couples, families, groups from Indirapuram, Ghaziabad, Noida.",
     "duration": "4 Nights / 5 Days",
     "images": [
-      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1280"
+      "/packages/manali-adventure.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1004,7 +1004,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Classic Shimla holiday from Delhi NCR. Colonial architecture, Mall Road, Kufri, toy train. Timeless hill station for families from Indirapuram, Ghaziabad, Noida, Greater Noida.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1597074866923-dc0589150234?w=1280"
+      "/packages/shimla-family.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1061,7 +1061,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Backpacker's paradise — Kasol & Kheerganga — from Ghaziabad & Delhi NCR. Hot springs at 3,050m, Parvati Valley, Israeli cafes. For youth from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"
+      "/packages/kasol-kheerganga.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1112,7 +1112,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Epic Spiti Valley circuit from Ghaziabad & Delhi NCR. Moonscapes, ancient monasteries, Key Gompa, Chandratal Lake, highest villages. Bucket-list adventure from Indirapuram, Noida, Delhi.",
     "duration": "8 Nights / 9 Days",
     "images": [
-      "https://images.unsplash.com/photo-1573408259889-e93bed8d0d27?w=1280"
+      "/packages/spiti-valley-expedition.jpg"
     ],
     "price": {
       "Innova Crysta (6-seater)": {
@@ -1189,7 +1189,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Mini Switzerland of India — Khajjiar — with charming Dalhousie from Ghaziabad & Delhi NCR. Pine forests, meadows, colonial churches. Peaceful retreat from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"
+      "/packages/dalhousie-khajjiar.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1241,7 +1241,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Classic Shimla-Manali combo from Ghaziabad & Delhi NCR. Two iconic hill stations in one trip. Best honeymoon & family package from Indirapuram, Noida, Delhi.",
     "duration": "6 Nights / 7 Days",
     "images": [
-      "https://images.unsplash.com/photo-1597074866923-dc0589150234?w=1280"
+      "/packages/shimla-manali-combo.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1313,7 +1313,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Romantic Kullu-Manali honeymoon from Ghaziabad & Delhi NCR. Snow-capped peaks, riverside walks, candlelight dinners. Perfect for newlyweds from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
     "images": [
-      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1280"
+      "/packages/kullu-manali-honeymoon.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1377,7 +1377,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Magnificent Pink City — Jaipur — from Delhi NCR. Amber Fort, Hawa Mahal, City Palace, vibrant bazaars. Royal Rajasthani experience from Indirapuram, Ghaziabad, Noida.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1280"
+      "/packages/jaipur-pink-city.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1429,7 +1429,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Sacred pilgrimage to Khatu Shyam Ji Temple from Delhi NCR. Visit Barbarik temple with Salasar Balaji & Rani Sati Dadi. Devotional trip from Indirapuram, Ghaziabad, Noida.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/khatu-shyam-darshan.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1480,7 +1480,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Romantic Udaipur — City of Lakes — from Ghaziabad & Delhi NCR. Lake Pichola, City Palace, Jag Mandir. Perfect honeymoon & couple trip from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/udaipur-city-of-lakes.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1533,7 +1533,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Golden City — Jaisalmer — desert safari from Ghaziabad & Delhi NCR. Camel rides, sand dunes, Sonar Qila, Patwon Ki Haveli. Rajasthani adventure from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/jaisalmer-desert-safari.jpg"
     ],
     "price": {
       "Innova Crysta (6-seater)": {
@@ -1585,7 +1585,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Majestic Jodhpur — Blue City — from Ghaziabad & Delhi NCR. Mehrangarh Fort, Umaid Bhawan, blue-painted old city. For history lovers from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/jodhpur-blue-city.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1631,7 +1631,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Sacred Pushkar & Ajmer from Ghaziabad & Delhi NCR. Brahma Temple, Pushkar Lake, Ajmer Sharif Dargah. Spiritual journey from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/pushkar-ajmer.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1681,7 +1681,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Rajasthan's only hill station — Mount Abu — from Ghaziabad & Delhi NCR. Dilwara Jain Temples, Nakki Lake, sunset point. Cool escape from Indirapuram, Noida, Delhi.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/mount-abu-retreat.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1733,7 +1733,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "India's iconic Golden Triangle — Delhi, Agra & Jaipur — from Ghaziabad & Delhi NCR. Taj Mahal, Amber Fort, Red Fort. Must-do circuit for tourists from Indirapuram, Noida, Delhi.",
     "duration": "4 Nights / 5 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/golden-triangle.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1795,7 +1795,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Visit the Taj Mahal on a quick Agra weekend from Ghaziabad & Delhi NCR. Agra Fort, Fatehpur Sikri, Mehtab Bagh. Perfect day/weekend trip from Indirapuram, Noida, Delhi.",
     "duration": "1 Night / 2 Days",
     "images": [
-      "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1280"
+      "/packages/agra-taj-mahal-weekend.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1842,7 +1842,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Sacred Mathura & Vrindavan pilgrimage from Delhi NCR. Birthplace of Lord Krishna. Banke Bihari, Prem Mandir, Krishna Janmabhoomi. For devotees from Indirapuram, Ghaziabad, Noida.",
     "duration": "1 Night / 2 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/mathura-vrindavan-darshan.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1888,7 +1888,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Taj Mahal + Krishna's birthplace in one trip from Ghaziabad & Delhi NCR. Agra, Mathura & Vrindavan heritage-spiritual combo. From Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1280"
+      "/packages/agra-mathura-vrindavan-combo.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1940,7 +1940,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Kashi — the oldest living city — from Delhi NCR. Ganga Aarti, Kashi Vishwanath, boat ride at sunrise. Deep spiritual experience from Indirapuram, Ghaziabad, Noida.",
     "duration": "3 Nights / 4 Days",
     "images": [
-      "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1280"
+      "/packages/varanasi-spiritual.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -1994,7 +1994,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Visit the magnificent Ram Mandir in Ayodhya from Ghaziabad & Delhi NCR. Sacred birthplace of Lord Ram. Pilgrimage for devotees from Indirapuram, Noida, Greater Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/ayodhya-ram-mandir.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -2045,7 +2045,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Visit the sacred Triveni Sangam in Prayagraj from Ghaziabad & Delhi NCR. Confluence of Ganga, Yamuna & Saraswati. Spiritual journey from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/prayagraj-triveni-sangam.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -2092,7 +2092,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Ultimate spiritual circuit — Varanasi, Ayodhya & Prayagraj — from Ghaziabad & Delhi NCR. Three holiest cities in one trip. For devotees from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
     "images": [
-      "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1280"
+      "/packages/varanasi-ayodhya-prayagraj.jpg"
     ],
     "price": {
       "Innova Crysta (6-seater)": {
@@ -2156,7 +2156,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Sun, sand & sea in Goa from Delhi NCR. Beaches, nightlife, water sports, Portuguese heritage. Perfect vacation from Indirapuram, Ghaziabad, Noida.",
     "duration": "4 Nights / 5 Days",
     "images": [
-      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1280"
+      "/packages/goa-beach-holiday.jpg"
     ],
     "price": {
       "Flight + Sedan": {
@@ -2214,7 +2214,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "God's Own Country — Kerala — from Ghaziabad & Delhi NCR. Alleppey houseboat, Munnar tea gardens, Cochin heritage. Dream vacation from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
     "images": [
-      "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1280"
+      "/packages/kerala-backwaters.jpg"
     ],
     "price": {
       "Flight + Sedan": {
@@ -2276,7 +2276,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Paradise on Earth — Kashmir — from Ghaziabad & Delhi NCR. Dal Lake shikara, Gulmarg gondola, Pahalgam valleys. Dream trip from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
     "images": [
-      "https://images.unsplash.com/photo-1566837945700-30057527ade0?w=1280"
+      "/packages/kashmir-paradise.jpg"
     ],
     "price": {
       "Flight + Innova": {
@@ -2339,7 +2339,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Epic Ladakh road trip from Ghaziabad & Delhi NCR. Pangong Lake, Nubra Valley, Khardung La, monasteries. Ultimate adventure from Indirapuram, Noida, Delhi.",
     "duration": "8 Nights / 9 Days",
     "images": [
-      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"
+      "/packages/ladakh-adventure.jpg"
     ],
     "price": {
       "Flight + Innova": {
@@ -2418,7 +2418,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Sacred Golden Temple & Wagah Border from Ghaziabad & Delhi NCR. Harmandir Sahib, Jallianwala Bagh, Wagah ceremony. Spiritual trip from Indirapuram, Noida, Delhi.",
     "duration": "2 Nights / 3 Days",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/amritsar-golden-temple.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -2464,7 +2464,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Queen of Hills — Darjeeling — with Gangtok from Ghaziabad & Delhi NCR. Kanchenjunga sunrise, tea gardens, monasteries. For travelers from Indirapuram, Noida, Delhi.",
     "duration": "6 Nights / 7 Days",
     "images": [
-      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"
+      "/packages/darjeeling-gangtok.jpg"
     ],
     "price": {
       "Flight + Innova": {
@@ -2532,7 +2532,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Scotland of the East — Meghalaya — from Ghaziabad & Delhi NCR. Living root bridges, wettest place on earth, crystal caves. Offbeat adventure from Indirapuram, Noida, Delhi.",
     "duration": "5 Nights / 6 Days",
     "images": [
-      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280"
+      "/packages/meghalaya-shillong-cherrapunji.jpg"
     ],
     "price": {
       "Flight + Innova": {
@@ -2595,7 +2595,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Full day Delhi sightseeing from Ghaziabad & Indirapuram. Red Fort, India Gate, Qutub Minar, Lotus Temple, Akshardham. For visitors and families from Noida, Greater Noida, Delhi NCR.",
     "duration": "1 Day",
     "images": [
-      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1280"
+      "/packages/delhi-sightseeing-day.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -2636,7 +2636,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Taj Mahal same-day trip from Ghaziabad & Delhi NCR. See the wonder of the world and return by evening. Quick trip from Indirapuram, Noida, Delhi.",
     "duration": "1 Day",
     "images": [
-      "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1280"
+      "/packages/same-day-agra.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -2676,7 +2676,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Reliable 24/7 airport pickup & drop service from Indirapuram, Ghaziabad, Noida to IGI Airport Delhi. Professional drivers, clean AC cars, on-time guaranteed. Book Rio Travels India.",
     "duration": "One Way / Round Trip",
     "images": [
-      "https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=1280"
+      "/packages/airport-transfer-igi.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
@@ -2717,7 +2717,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Premium decorated wedding cars & marriage doli service across Indirapuram, Ghaziabad, Noida & Delhi NCR. Beautifully decorated vehicles, punctual service, ceremony-ready. Rio Travels India.",
     "duration": "As per event",
     "images": [
-      "https://images.unsplash.com/photo-1519741497674-611481863552?w=1280"
+      "/packages/marriage-doli-service.jpg"
     ],
     "price": {
       "Decorated Sedan": {
@@ -2759,7 +2759,7 @@ export const localPackages: Record<string, Omit<Package, "id">> = {
     "description": "Monthly corporate cab service for offices in Ghaziabad, Noida & Delhi NCR. Dedicated fleet, monthly billing, employee transport. Hassle-free corporate travel from Indirapuram. Rio Travels India.",
     "duration": "Monthly Contract",
     "images": [
-      "https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=1280"
+      "/packages/corporate-cab-monthly.jpg"
     ],
     "price": {
       "Swift Dzire (4-seater)": {
