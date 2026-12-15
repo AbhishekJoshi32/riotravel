@@ -78,14 +78,14 @@ export default function TaxiServicesPage() {
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
             <a
-              href="tel:+919811244451"
+              href="tel:+919910994216"
               className="inline-flex items-center gap-2 px-5 py-3 bg-white text-blue-700 font-semibold rounded-full hover:bg-blue-50 transition-colors"
             >
               <Phone className="h-4 w-4" />
-              Call +91 98112 44451
+              Call +91 99109 94216
             </a>
             <a
-              href="https://wa.me/919811244451"
+              href="https://wa.me/919910994216"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-3 bg-green-500 text-white font-semibold rounded-full hover:bg-green-600 transition-colors"
@@ -247,11 +247,11 @@ export default function TaxiServicesPage() {
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a
-              href="tel:+919811244451"
+              href="tel:+919910994216"
               className="inline-flex items-center gap-2 px-6 py-3 bg-white text-blue-700 font-semibold rounded-full hover:bg-blue-50 transition-colors"
             >
               <Phone className="h-4 w-4" />
-              +91 98112 44451
+              +91 99109 94216
             </a>
             <Link
               href="/contact"
