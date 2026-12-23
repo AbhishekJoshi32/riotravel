@@ -3,11 +3,13 @@
     {
       "target": "prod",
       "public": "out",
+      "cleanUrls": true,
       "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
     },
     {
       "target": "dev",
       "public": "out",
+      "cleanUrls": true,
       "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
     }
   ]
